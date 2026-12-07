@@ -3,6 +3,7 @@ export const site = {
   name: "Goalificus",
   url: "https://goalificus.com",
   company: "Seeravora LLC",
+  companyState: "Illinois",
   supportEmail: "support@goalificus.com",
   price: "$19.99",
   trialDays: 7,

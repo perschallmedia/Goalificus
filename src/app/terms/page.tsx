@@ -54,11 +54,14 @@ export default function Page() {
       <h2>Ending this agreement</h2>
       <p>You may stop using Goalificus at any time. If you break these terms, your license may end. Your data stays on your computer either way.</p>
 
+      <h2>Governing law</h2>
+      <p>These terms are governed by the laws of the State of {site.companyState}, United States, without regard to its conflict-of-law rules. This does not take away any protection you have under the consumer laws of the place where you live.</p>
+
       <h2>Changes</h2>
       <p>We may update these terms. The date at the top shows the latest version. Changes do not reduce what you already paid for under an earlier version.</p>
 
       <h2>Contact</h2>
-      <p>{site.company}, maker of Goalificus. Email <Mail />.</p>
+      <p>{site.company}, an {site.companyState} limited liability company and the maker of Goalificus. Email <Mail />.</p>
     </Doc>
   );
 }

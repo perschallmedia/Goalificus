@@ -10,6 +10,7 @@ export function SiteHeader() {
           <img src="/img/app-logo.png" alt="Goalificus" width={176} height={46} />
         </Link>
         <ul>
+          <li><Link href="/#system">How It Works</Link></li>
           <li><Link href="/#features">Features</Link></li>
           <li><Link href="/pricing">Pricing</Link></li>
           <li><Link href="/#compare">Compare</Link></li>

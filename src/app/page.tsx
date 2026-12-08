@@ -1,12 +1,59 @@
 import Image from "next/image";
 import { site } from "@/lib/site";
 import { TryButton, BuyLink } from "@/components/Buttons";
-import { Pricing, Reasons, Compare, Faq, FinalCta } from "@/components/Sections";
+import { Pricing, Compare, Faq } from "@/components/Sections";
 import { Download } from "@/components/Download";
 
-const features = [
+const apps = [
+  ["Todoist Pro", "Tasks", "$60"], ["TickTick Premium", "Tasks and habits", "$49.99"],
+  ["Notion Plus", "Notes and pages", "$120"], ["YNAB", "Budget", "$109"],
+];
+
+const components = [
+  { c: "violet", t: "Direction", s: "What you\u2019re working toward.", p: "Your Vision defines the future you want to create. Goals, Plans, Phases, Projects, and Tasks progressively turn that vision into achievable actions." },
+  { c: "blue", t: "Dimensions", s: "Where your effort belongs.", p: "Mind, Body, and Life represent the three fundamental areas of your life. Each supports and influences the others, helping you maintain balance while pursuing your ambitions." },
+  { c: "gold", t: "Feedback", s: "How you continuously improve.", p: "Reviewing your actions and results helps you recognize what\u2019s working, adjust your approach, and refine your direction as life evolves." },
+];
+
+const dims = [
+  { k: "mind", t: "Mind", items: ["Mindset", "Personality", "Learning", "Communication", "Habits"] },
+  { k: "body", t: "Body", items: ["Fitness", "Medical", "Hygiene"] },
+  { k: "life", t: "Life", items: ["Home", "Business", "Relationships", "Fun"] },
+];
+
+const levels = [
+  ["Vision & Eras", "Define the future you want"], ["Goals", "Identify what to achieve"], ["Plans", "Develop strategies"],
+  ["Phases", "Run a Plan in stages"], ["Projects", "Organize the work"], ["Tasks", "Turn plans into action"],
+];
+
+const tools = [
+  { c: "blue", t: "Agenda", s: "Organize and execute.", p: "Connect your long-term vision to your daily activities. Organize your goals, plans, projects, and tasks through three complementary perspectives: Flow View, Tree View, and List View." },
+  { c: "green", t: "Budget", s: "Manage your resources.", p: "Track your income, expenses, and savings to better align your financial resources with your personal goals and future ambitions." },
+  { c: "violet", t: "Journal", s: "Reflect and improve.", p: "Capture experiences, evaluate progress, and learn from your results through your Daily Journal and Fitness Journal." },
+];
+
+const cycle = [
+  ["Plan", "Set the Goals, Plans and Tasks that serve your Vision."],
+  ["Act", "Work today\u2019s Tasks from your Agenda."],
+  ["Reflect", "Write what moved forward and what got in the way."],
+  ["Improve", "Adjust the plan, then start the next round."],
+];
+
+const loops = [
+  ["Single Loop", "What happened?", "Fix the action: reschedule, split or redo a Task."],
+  ["Double Loop", "Why did it happen?", "Fix the method: change the Plan or the Project behind it."],
+  ["Triple Loop", "What should I change in my plan, goals, or vision?", "Fix the direction: rethink a Goal, an Era or the Vision itself."],
+];
+
+const views = [
+  ["view-flow", "Flow View", "One focused path from Vision to the Task in front of you."],
+  ["view-tree", "Tree View", "The big picture in four linked columns."],
+  ["view-list", "List View", "Every item in one table to sort, filter and review."],
+];
+
+const fourTools = [
   {
-    eyebrow: "Vision and Eras", title: "Plan years ahead, one Era at a time", img: "vision-tab", w: 1417, h: 920,
+    eyebrow: "Planner", title: "Plan years ahead, one Era at a time", img: "vision-tab", w: 1417, h: 920,
     text: "Divide your future into up to five Eras, such as Get Grounded, Build Momentum and Freedom and Balance. Each Era holds its Goals and a milestone that marks when you have arrived.",
     alt: "The Vision tab showing an Era with Goals grouped by Mind, Body and Life",
     points: ["Up to 5 Eras with milestones", "Goals grouped by Mind, Body and Life", "Import a ready-made roadmap to start fast"],
@@ -18,39 +65,42 @@ const features = [
     points: ["Repeats like \u201cEvery Mon, Wed & Fri\u201d or \u201cSecond Tuesday\u201d", "Seasonal Tasks, such as April through October", "Specific day, general time or flexible windows"],
   },
   {
-    eyebrow: "Household Budget", title: "A Budget that reminds you", img: "budget", w: 1416, h: 1335,
+    eyebrow: "Budget", title: "A household Budget that reminds you", img: "budget", w: 1423, h: 2191, tall: true,
     text: "Track paychecks, bills, credit cards and bank balances for everyone in your household. Every bill becomes a reminder in your Agenda automatically.",
-    alt: "The Budget tab with income, expenses, savings and bank balances",
-    points: ["Twice-a-month, weekly and seasonal bills", "Set-aside amounts for bills every few months", "Totals by person, with planned savings"],
+    alt: "The Budget tab with totals, bank balances, paychecks, bills by category and credit cards",
+    points: ["Bills grouped by category with monthly totals", "Weekly, every-2-weeks and monthly repeats", "Totals by person, with planned savings"],
   },
   {
-    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 2325, h: 1160,
-    text: "Daily and Fitness Journals ask what moved you forward and what got in the way. Link each entry to the Goals and Tasks it affects, so your lessons feed back into your plan.",
-    alt: "The Journal tab with Daily and Fitness Journal entries and a fitness program picture",
+    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 2330, h: 1162,
+    text: "The Daily Journal asks what moved forward, what got in the way and what you will adjust. The Fitness Journal records diet, exercise and progress beside your own fitness plan picture.",
+    alt: "The Journal tab with Daily and Fitness entries and a Fitness Plan picture panel",
     points: ["Daily Journal and Fitness Journal", "Links to the Goals, Plans and Tasks they affect", "Search every entry by text, month or year"],
   },
 ];
 
-const views = [
-  ["view-flow", "Flow View", "One focused path from Vision to the Task in front of you."],
-  ["view-tree", "Tree View", "The big picture in four linked columns."],
-  ["view-list", "List View", "Every item in one table to sort, filter and review."],
+const storage = [
+  { icon: "local", t: "Local", s: "SQLite on device", p: "Everything stays on your computer. Works fully offline.", badge: "Included" },
+  { icon: "cloud", t: "BYO Cloud", s: "Encrypted sync", p: "Sync through your own Google Drive, iCloud Drive or OneDrive, encrypted on your computer first.", badge: "Included" },
+  { icon: "managed", t: "Managed", s: "Hosted service", p: "We host and sync for you, billed monthly. Optional.", badge: "Coming later" },
 ];
 
-const apps = [
-  ["Todoist Pro", "Tasks", "$60"], ["TickTick Premium", "Tasks and habits", "$49.99"],
-  ["Notion Plus", "Notes and pages", "$120"], ["YNAB", "Budget", "$109"],
-];
+function StoreIcon({ k }: { k: string }) {
+  const p = { width: 30, height: 30, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+  if (k === "local") return <svg {...p}><path d="M22 12H2" /><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" /><path d="M6 16h.01M10 16h.01" /></svg>;
+  if (k === "cloud") return <svg {...p}><path d="M12 13v8" /><path d="m8 17 4-4 4 4" /><path d="M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.29" /></svg>;
+  return <svg {...p}><rect x="2" y="3" width="20" height="8" rx="2" /><rect x="2" y="13" width="20" height="8" rx="2" /><path d="M6 7h.01M6 17h.01" /></svg>;
+}
 
 export default function Home() {
   return (
     <>
+      {/* 1. Hero */}
       <header className="hero">
         <div className="wrap">
           <span className="pill">Version 1.0 for Mac, Windows and Linux</span>
-          <h1>The planner that knows <span className="grad">why every Task matters</span></h1>
-          <p className="what">A complete life-management system that connects your Vision to your daily Tasks.</p>
-          <p className="lead">Most to-do apps give you a list. Goalificus gives you a map: your Vision, broken into Eras, Goals, Plans, Phases, Projects and Tasks, all connected to your Agenda, your household Budget and your Journal.</p>
+          <h1>One Life. One Vision.<br /><span className="grad">One Unified System.</span></h1>
+          <p className="what">Goalificus is a complete life management system designed to connect your long-term ambitions with your everyday actions.</p>
+          <p className="lead">Rather than managing your goals, projects, tasks, finances, and personal development separately, Goalificus brings them together into one unified system.</p>
           <div className="ctas"><TryButton /><BuyLink /></div>
           <p className="terms"><b>{site.trialDays}-day free trial, then {site.price} once.</b> No subscription for Local Storage or BYO Cloud.</p>
           <p className="fine">No account, email or credit card needed to try it.</p>
@@ -63,17 +113,18 @@ export default function Home() {
 
       <div className="wrap stats">
         <div><b>6 Levels</b>Vision to Task, all linked</div>
-        <div><b>3 Views</b>Flow, Tree and List</div>
-        <div><b>4 Apps in 1</b>Planner, Agenda, Budget, Journal</div>
-        <div><b>BYO Cloud</b>Google Drive, iCloud Drive or OneDrive</div>
+        <div><b>3 Dimensions</b>Mind, Body and Life</div>
+        <div><b>4 Tools in 1</b>Planner, Agenda, Budget, Journal</div>
+        <div><b>BYO Cloud</b>Your own cloud drive</div>
         <div><b>{site.price} Once</b>Never a subscription</div>
       </div>
 
+      {/* 2. The Problem */}
       <section>
         <div className="wrap">
           <div className="head">
             <div className="eyebrow">The problem</div>
-            <h2>Your life is spread across four apps that never talk</h2>
+            <h2>Your life is spread across apps that never talk</h2>
             <p>Your goals sit in a notebook, your tasks in a to-do app, your bills in a budgeting app and your reflections somewhere else. None of them can tell you whether today&apos;s work moves your life forward.</p>
           </div>
           <div className="problem">
@@ -88,10 +139,102 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 3. The System */}
+      <section id="system" className="band">
+        <div className="wrap">
+          <div className="head">
+            <div className="eyebrow">The System</div>
+            <h2>How It All Works Together</h2>
+            <p>At the heart of Goalificus are three interconnected components.</p>
+          </div>
+          <div className="diagram">
+            <Image src="/img/system.png" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={2500} height={1667} sizes="(max-width: 1248px) 100vw, 1200px" />
+          </div>
+          <div className="trio">
+            {components.map((x) => (
+              <div className={`tc ${x.c}`} key={x.t}>
+                <h3>{x.t}</h3><div className="sub">{x.s}</div><p>{x.p}</p>
+              </div>
+            ))}
+          </div>
+          <div className="dims">
+            {dims.map((d) => (
+              <div className={`dim ${d.k}`} key={d.k}>
+                <h3>{d.t}</h3>
+                <ul>{d.items.map((i) => <li key={i}>{i}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+          <p className="flowline">Planning moves from your Vision outward toward daily action, while feedback flows back inward, helping you improve your plans and stay aligned with your larger purpose.</p>
+        </div>
+      </section>
+
+      {/* 4. How Goalificus Works */}
+      <section id="how">
+        <div className="wrap">
+          <div className="head">
+            <div className="eyebrow">Putting the System into Practice</div>
+            <h2>How Goalificus Works</h2>
+            <p>Every Task traces back to your Vision through six connected levels.</p>
+          </div>
+          <ol className="ladder">
+            {levels.map(([t, d], i) => (
+              <li key={t} className={`l${i}`}><b>{t}</b><span>{d}</span></li>
+            ))}
+          </ol>
+          <div className="split practice">
+            <div>
+              <p className="intro">Goalificus brings this philosophy to life through three integrated tools:</p>
+              {tools.map((x) => (
+                <div className={`tool ${x.c}`} key={x.t}>
+                  <h3>{x.t} <span>&mdash; {x.s}</span></h3>
+                  <p>{x.p}</p>
+                </div>
+              ))}
+              <p className="together">Together, these tools create a continuous cycle of planning, execution, reflection, and improvement.</p>
+            </div>
+            <div className="diagram">
+              <Image src="/img/overview.png" alt="Goalificus Overview: Direction from Vision to Tasks, Dimensions of Mind, Body and Life, and the Agenda, Budget and Journal tools" width={2500} height={1667} sizes="(max-width: 1024px) 100vw, 680px" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. The Learning Cycle */}
+      <section id="cycle" className="band">
+        <div className="wrap">
+          <div className="head">
+            <div className="eyebrow">The Learning Cycle</div>
+            <h2>Plan. Act. Reflect. Improve.</h2>
+            <p>Turn your vision into real progress through a continuous cycle of execution and learning.</p>
+          </div>
+          <div className="cyclegrid">
+            <ol className="cycle">
+              {cycle.map(([t, d], i) => (
+                <li key={t} className={`c${i}`}><span className="n">{i + 1}</span><b>{t}</b><p>{d}</p></li>
+              ))}
+            </ol>
+            <div className="loops">
+              <h3>Triple Loop Learning</h3>
+              <p className="lsub">Each Journal entry links to the Goals, Plans and Tasks it affects, so lessons feed straight back into your plan.</p>
+              {loops.map(([t, q, d], i) => (
+                <div className={`loop k${i}`} key={t}><b>{t}</b><span className="q">{q}</span><p>{d}</p></div>
+              ))}
+            </div>
+          </div>
+          <div className="more">
+            <h3>More Than a Productivity App</h3>
+            <p>Goalificus isn&apos;t simply about getting more things done. It&apos;s about making sure the things you do are moving you toward the life you want to live.</p>
+            <p className="motto">Envision your future. Organize your life. Execute with purpose. Continuously improve.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Explore the Application */}
       <section id="features">
         <div className="wrap">
           <div className="head">
-            <div className="eyebrow">Three ways to look</div>
+            <div className="eyebrow">Explore the Application</div>
             <h2>Flow, Tree or List: your choice</h2>
             <p>Switch views in one click. Every view shows the same connected plan.</p>
           </div>
@@ -103,8 +246,30 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <div className="sorts">
+            <div className="sort">
+              <div className="chips"><span className="chip">Goals</span><span className="chip">Plans</span><span className="chip">Tasks</span></div>
+              <h3>GPT Grouping</h3>
+              <p>Sort by the plan itself: Goals by Era, Plans by Goal, and Projects and Tasks by the Plan they serve.</p>
+            </div>
+            <div className="sort">
+              <div className="chips"><span className="chip mind">Mind</span><span className="chip body">Body</span><span className="chip life">Life</span></div>
+              <h3>MBL Grouping</h3>
+              <p>Flip one switch to sort everything by Mind, Body and Life, and see at a glance where your effort is going.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          {features.map((f, i) => {
+      {/* 7. Four Tools, One System */}
+      <section id="tools" className="band">
+        <div className="wrap">
+          <div className="head">
+            <div className="eyebrow">Four Tools, One System</div>
+            <h2>Planner, Agenda, Budget and Journal</h2>
+            <p>Each tool is useful on its own. Together they share one plan, so nothing lives in isolation.</p>
+          </div>
+          {fourTools.map((f, i) => {
             const text = (
               <div>
                 <div className="eyebrow">{f.eyebrow}</div>
@@ -114,7 +279,7 @@ export default function Home() {
               </div>
             );
             const shot = (
-              <div className="shot">
+              <div className={"shot" + (f.tall ? " tall" : "")}>
                 <Image src={`/img/${f.img}.png`} alt={f.alt} width={f.w} height={f.h} sizes="(max-width: 1024px) 100vw, 660px" />
               </div>
             );
@@ -128,12 +293,34 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 8. Your Data, Your Choice */}
+      <section id="data">
+        <div className="wrap">
+          <div className="head">
+            <div className="eyebrow">Your Data, Your Choice</div>
+            <h2>Your plans stay yours</h2>
+            <p>Choose where Goalificus keeps your data. You can switch at any time, and your records are never sent to us.</p>
+          </div>
+          <div className="stores">
+            {storage.map((x, i) => (
+              <div className={"store" + (i === 0 ? " on" : "") + (i === 2 ? " later" : "")} key={x.t}>
+                {i === 0 && <i className="dot" aria-hidden="true" />}
+                <StoreIcon k={x.icon} />
+                <h3>{x.t}</h3>
+                <div className="s">{x.s}</div>
+                <p>{x.p}</p>
+                <span className={"badge" + (i === 2 ? " soon" : "")}>{x.badge}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 9–12 */}
       <Pricing />
-      <Reasons />
       <Compare />
       <Download />
       <Faq />
-      <FinalCta />
     </>
   );
 }

@@ -9,12 +9,6 @@ const apps = [
   ["Notion Plus", "Notes and pages", "$120"], ["YNAB", "Budget", "$109"],
 ];
 
-const components = [
-  { c: "violet", t: "Direction", s: "What you\u2019re working toward.", p: "Your Vision defines the future you want to create. Goals, Plans, Phases, Projects, and Tasks progressively turn that vision into achievable actions." },
-  { c: "blue", t: "Dimensions", s: "Where your effort belongs.", p: "Mind, Body, and Life represent the three fundamental areas of your life. Each supports and influences the others, helping you maintain balance while pursuing your ambitions." },
-  { c: "gold", t: "Feedback", s: "How you continuously improve.", p: "Reviewing your actions and results helps you recognize what\u2019s working, adjust your approach, and refine your direction as life evolves." },
-];
-
 const dims = [
   { k: "mind", t: "Mind", items: ["Mindset", "Personality", "Learning", "Communication", "Habits"] },
   { k: "body", t: "Body", items: ["Fitness", "Medical", "Hygiene"] },
@@ -98,8 +92,8 @@ export default function Home() {
       <header className="hero">
         <div className="wrap">
           <span className="pill">Version 1.0 for Mac, Windows and Linux</span>
-          <h1>One Life. One Vision.<br /><span className="grad">One Unified System.</span></h1>
-          <p className="what">Goalificus is a complete life management system designed to connect your long-term ambitions with your everyday actions.</p>
+          <h1 className="one">One Life. One Vision. <span className="grad">One Unified System.</span></h1>
+          <p className="what">A complete life-management system that connects your vision to your daily tasks.</p>
           <p className="lead">Rather than managing your goals, projects, tasks, finances, and personal development separately, Goalificus brings them together into one unified system.</p>
           <div className="ctas"><TryButton /><BuyLink /></div>
           <p className="terms"><b>{site.trialDays}-day free trial, then {site.price} once.</b> No subscription for Local Storage or BYO Cloud.</p>
@@ -116,7 +110,7 @@ export default function Home() {
         <div><b>3 Dimensions</b>Mind, Body and Life</div>
         <div><b>4 Tools in 1</b>Planner, Agenda, Budget, Journal</div>
         <div><b>BYO Cloud</b>Your own cloud drive</div>
-        <div><b>{site.price} Once</b>Never a subscription</div>
+        <div><b>{site.price} Once</b>No Subscription for Local or BYO Cloud</div>
       </div>
 
       {/* 2. The Problem */}
@@ -139,23 +133,28 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. The System */}
+      {/* 3. The Complete Life Management System */}
       <section id="system" className="band">
         <div className="wrap">
           <div className="head">
-            <div className="eyebrow">The System</div>
-            <h2>How It All Works Together</h2>
-            <p>At the heart of Goalificus are three interconnected components.</p>
+            <div className="eyebrow">Goalificus</div>
+            <h2>The Complete Life Management System</h2>
+            <p>Goalificus is built on one core structure: a Direction to follow, the Dimensions of your life it covers, and three tools that turn it into daily action.</p>
           </div>
           <div className="diagram">
-            <Image src="/img/system.png" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={2500} height={1667} sizes="(max-width: 1248px) 100vw, 1200px" />
+            <Image src="/img/goalificus-overview.png" alt="Goalificus Overview: Direction from Vision to Tasks, Dimensions of Mind, Body and Life, and the Agenda, Budget and Journal tools with Triple Loop Learning" width={1536} height={1024} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
-          <div className="trio">
-            {components.map((x) => (
-              <div className={`tc ${x.c}`} key={x.t}>
-                <h3>{x.t}</h3><div className="sub">{x.s}</div><p>{x.p}</p>
-              </div>
-            ))}
+          <div className="core">
+            <div className="tc violet">
+              <h3>Direction</h3><div className="sub">What you&rsquo;re working toward.</div>
+              <div className="chips path">{["Vision", "Goals", "Plans", "Phases", "Projects", "Tasks"].map((c) => <span className="chip" key={c}>{c}</span>)}</div>
+              <p>Your Vision defines the future you want to create. Goals, Plans, Phases, Projects and Tasks break it down, step by step, into actions you can take this week.</p>
+            </div>
+            <div className="tc blue">
+              <h3>Dimensions</h3><div className="sub">Where your effort belongs.</div>
+              <div className="chips">{dims.map((d) => <span className={`chip ${d.k}`} key={d.k}>{d.t}</span>)}</div>
+              <p>Every item belongs to Mind, Body or Life, the three areas that support and influence each other, so you can keep your ambitions in balance.</p>
+            </div>
           </div>
           <div className="dims">
             {dims.map((d) => (
@@ -165,17 +164,27 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="flowline">Planning moves from your Vision outward toward daily action, while feedback flows back inward, helping you improve your plans and stay aligned with your larger purpose.</p>
+          <p className="intro center">The structure is carried out by three integrated tools:</p>
+          <div className="trio">
+            {tools.map((x) => (
+              <div className={`tc ${x.c}`} key={x.t}>
+                <h3>{x.t}</h3><div className="sub">{x.s}</div><p>{x.p}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
-      {/* 4. How Goalificus Works */}
+      {/* 4. How the System Works */}
       <section id="how">
         <div className="wrap">
           <div className="head">
-            <div className="eyebrow">Putting the System into Practice</div>
-            <h2>How Goalificus Works</h2>
-            <p>Every Task traces back to your Vision through six connected levels.</p>
+            <div className="eyebrow">How It Works</div>
+            <h2>Six Levels, One Direction</h2>
+            <p>Vision, Goals, Plans, Phases, Projects and Tasks work as one system. Planning moves outward from your Vision to daily action, and feedback from your Journal flows back in.</p>
+          </div>
+          <div className="diagram">
+            <Image src="/img/system.png" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={2500} height={1667} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
           <ol className="ladder">
             {levels.map(([t, d], i) => (
@@ -184,17 +193,16 @@ export default function Home() {
           </ol>
           <div className="split practice">
             <div>
-              <p className="intro">Goalificus brings this philosophy to life through three integrated tools:</p>
-              {tools.map((x) => (
-                <div className={`tool ${x.c}`} key={x.t}>
-                  <h3>{x.t} <span>&mdash; {x.s}</span></h3>
-                  <p>{x.p}</p>
-                </div>
-              ))}
-              <p className="together">Together, these tools create a continuous cycle of planning, execution, reflection, and improvement.</p>
+              <h3 className="h3big">Each level answers &ldquo;why&rdquo; for the one below it</h3>
+              <p>Your Vision sits at the center. Each Goal serves the Vision, each Plan serves a Goal, Phases run a Plan in stages, Projects hold the work, and Tasks put it on your calendar. Because every item is linked to its parent, a Task is never just a chore. It is the smallest step toward the life you described.</p>
+              <p>Around the plan sit Mind, Body and Life, with the habits, routines, connection and energy that keep you going.</p>
             </div>
-            <div className="diagram">
-              <Image src="/img/overview.png" alt="Goalificus Overview: Direction from Vision to Tasks, Dimensions of Mind, Body and Life, and the Agenda, Budget and Journal tools" width={2500} height={1667} sizes="(max-width: 1024px) 100vw, 680px" />
+            <div className="loops">
+              <h3>The Journal closes the loop</h3>
+              <p className="lsub">Triple Loop Learning turns each Journal entry into feedback at the right level of the plan.</p>
+              {loops.map(([t, q, d], i) => (
+                <div className={`loop k${i}`} key={t}><b>{t}</b><span className="q">{q}</span><p>{d}</p></div>
+              ))}
             </div>
           </div>
         </div>
@@ -208,23 +216,26 @@ export default function Home() {
             <h2>Plan. Act. Reflect. Improve.</h2>
             <p>Turn your vision into real progress through a continuous cycle of execution and learning.</p>
           </div>
-          <div className="cyclegrid">
-            <ol className="cycle">
-              {cycle.map(([t, d], i) => (
-                <li key={t} className={`c${i}`}><span className="n">{i + 1}</span><b>{t}</b><p>{d}</p></li>
-              ))}
-            </ol>
-            <div className="loops">
-              <h3>Triple Loop Learning</h3>
-              <p className="lsub">Each Journal entry links to the Goals, Plans and Tasks it affects, so lessons feed straight back into your plan.</p>
-              {loops.map(([t, q, d], i) => (
-                <div className={`loop k${i}`} key={t}><b>{t}</b><span className="q">{q}</span><p>{d}</p></div>
-              ))}
+          <ol className="cycle four">
+            {cycle.map(([t, d], i) => (
+              <li key={t} className={`c${i}`}><span className="n">{i + 1}</span><b>{t}</b><p>{d}</p></li>
+            ))}
+          </ol>
+          <div className="twoway">
+            <h3>A Two-Way Connection</h3>
+            <p className="tw-lead">You are not just checking off Tasks. You can trace any action back to its purpose, then use what you have learned to refine the plan.</p>
+            <div className="tw-grid">
+              <div className="tw up">
+                <div className="tw-h"><span className="arr" aria-hidden="true">&uarr;</span> Trace it back</div>
+                <div className="tw-path">Task &rarr; Project &rarr; Phase &rarr; Plan &rarr; Goal &rarr; Vision</div>
+                <p>Select any Task and see exactly which Goal and Vision it serves, so you always know why it matters.</p>
+              </div>
+              <div className="tw down">
+                <div className="tw-h"><span className="arr" aria-hidden="true">&darr;</span> Feed it forward</div>
+                <div className="tw-path">Journal &rarr; lesson &rarr; adjust the Task, Plan, Goal or Vision</div>
+                <p>Link a Journal entry to the items it affects, and the lesson shows up right where you will act on it next.</p>
+              </div>
             </div>
-          </div>
-          <div className="more">
-            <h3>More Than a Productivity App</h3>
-            <p>Goalificus isn&apos;t simply about getting more things done. It&apos;s about making sure the things you do are moving you toward the life you want to live.</p>
             <p className="motto">Envision your future. Organize your life. Execute with purpose. Continuously improve.</p>
           </div>
         </div>

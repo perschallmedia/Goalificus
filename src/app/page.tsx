@@ -9,17 +9,6 @@ const apps = [
   ["Notion Plus", "Notes and pages", "$120"], ["YNAB", "Budget", "$109"],
 ];
 
-const dims = [
-  { k: "mind", t: "Mind", items: ["Mindset", "Personality", "Learning", "Communication", "Habits"] },
-  { k: "body", t: "Body", items: ["Fitness", "Medical", "Hygiene"] },
-  { k: "life", t: "Life", items: ["Home", "Business", "Relationships", "Fun"] },
-];
-
-const levels = [
-  ["Vision & Eras", "Define the future you want"], ["Goals", "Identify what to achieve"], ["Plans", "Develop strategies"],
-  ["Phases", "Run a Plan in stages"], ["Projects", "Organize the work"], ["Tasks", "Turn plans into action"],
-];
-
 const tools = [
   { c: "blue", t: "Agenda", s: "Organize and execute.", p: "Connect your long-term vision to your daily activities. Organize your goals, plans, projects, and tasks through three complementary perspectives: Flow View, Tree View, and List View." },
   { c: "green", t: "Budget", s: "Manage your resources.", p: "Track your income, expenses, and savings to better align your financial resources with your personal goals and future ambitions." },
@@ -144,25 +133,17 @@ export default function Home() {
           <div className="diagram">
             <Image src="/img/goalificus-overview.png" alt="Goalificus Overview: Direction from Vision to Tasks, Dimensions of Mind, Body and Life, and the Agenda, Budget and Journal tools with Triple Loop Learning" width={1536} height={1024} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
-          <div className="core">
-            <div className="tc violet">
-              <h3>Direction</h3><div className="sub">What you&rsquo;re working toward.</div>
-              <div className="chips path">{["Vision", "Goals", "Plans", "Phases", "Projects", "Tasks"].map((c) => <span className="chip" key={c}>{c}</span>)}</div>
-              <p>Your Vision defines the future you want to create. Goals, Plans, Phases, Projects and Tasks break it down, step by step, into actions you can take this week.</p>
+          <div className="prose two">
+            <div>
+              <h3>Direction: A Path You Can Follow</h3>
+              <p>A Vision on its own is a wish. Goalificus gives it a shape by dividing your future into Eras, the chapters of your life such as getting grounded or building momentum, and then asking what has to be true by the end of each one. Those answers become Goals. Plans decide how you will reach them, and Phases let you take a Plan in stages so you are never trying to do everything at once.</p>
+              <p>By the time the path reaches Projects and Tasks, the big picture has become something concrete enough to put on a calendar. Because every step stays linked to the one above it, you can change course at any level and see right away what that change touches below.</p>
             </div>
-            <div className="tc blue">
-              <h3>Dimensions</h3><div className="sub">Where your effort belongs.</div>
-              <div className="chips">{dims.map((d) => <span className={`chip ${d.k}`} key={d.k}>{d.t}</span>)}</div>
-              <p>Every item belongs to Mind, Body or Life, the three areas that support and influence each other, so you can keep your ambitions in balance.</p>
+            <div>
+              <h3>Dimensions: A Life Kept in Balance</h3>
+              <p>Most planners treat life as one long to-do list, and the loudest area usually wins. Work crowds out health, and health crowds out the people and interests that make the effort worthwhile. Goalificus places every item in Mind, Body or Life, so you can see at a glance where your time and attention are going and which area has quietly been left behind.</p>
+              <p>The three areas also feed each other. Better sleep and fitness sharpen your focus, a clearer mind makes better decisions at home and at work, and a steadier home life frees up energy for growth. Planning them side by side lets one area lift the others instead of competing with them.</p>
             </div>
-          </div>
-          <div className="dims">
-            {dims.map((d) => (
-              <div className={`dim ${d.k}`} key={d.k}>
-                <h3>{d.t}</h3>
-                <ul>{d.items.map((i) => <li key={i}>{i}</li>)}</ul>
-              </div>
-            ))}
           </div>
           <p className="intro center">The structure is carried out by three integrated tools:</p>
           <div className="trio">
@@ -186,11 +167,10 @@ export default function Home() {
           <div className="diagram">
             <Image src="/img/system.png" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={2500} height={1667} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
-          <ol className="ladder">
-            {levels.map(([t, d], i) => (
-              <li key={t} className={`l${i}`}><b>{t}</b><span>{d}</span></li>
-            ))}
-          </ol>
+          <div className="prose">
+            <p>Each level works on a different horizon. Your Vision and its Eras look years ahead, Goals give each Era its targets, Plans and Phases cover the coming months and weeks, and Projects and Tasks fill your days. Most tools handle only one of these horizons, so the long view and the daily work drift apart. Goalificus keeps them on a single thread, so today&rsquo;s smallest Task and your biggest ambition are always part of the same picture.</p>
+            <p>The system is also built to change. Life rarely goes to plan, and when something shifts, you do not start over. You adjust the level where the change belongs and keep everything else intact. A missed week becomes a rescheduled Task, a method that is not working becomes a revised Plan, and a new priority becomes a new Goal within your Vision.</p>
+          </div>
           <div className="split practice">
             <div>
               <h3 className="h3big">Each level answers &ldquo;why&rdquo; for the one below it</h3>

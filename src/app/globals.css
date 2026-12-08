@@ -257,3 +257,8 @@ footer .legal{margin-top:18px;font-size:13px;color:#7d7b90}
   .twoway{padding:28px 20px}
   .dim{flex-direction:column;align-items:flex-start;gap:10px}
 }
+.prose{max-width:880px;margin:44px auto 8px;color:#c9c4dc;font-size:17.5px;line-height:1.75}
+.prose p{margin:0 0 16px}
+.prose h3{color:#fff;font-size:21px;margin:0 0 12px}
+.prose.two{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:860px){.prose.two{grid-template-columns:1fr;gap:20px}}

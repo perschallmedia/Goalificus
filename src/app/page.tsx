@@ -36,7 +36,7 @@ const views = [
 
 const fourTools = [
   {
-    eyebrow: "Planner", title: "Plan years ahead, one Era at a time", img: "vision-tab", w: 1417, h: 920,
+    eyebrow: "Vision Planner", title: "Plan years ahead, one Era at a time", img: "vision-tab", w: 1417, h: 920,
     text: "Divide your future into up to five Eras, such as Get Grounded, Build Momentum and Freedom and Balance. Each Era holds its Goals and a milestone that marks when you have arrived.",
     alt: "The Vision tab showing an Era with Goals grouped by Mind, Body and Life",
     points: ["Up to 5 Eras with milestones", "Goals grouped by Mind, Body and Life", "Import a ready-made roadmap to start fast"],
@@ -97,7 +97,7 @@ export default function Home() {
       <div className="wrap stats">
         <div><b>6 Levels</b>Vision to Task, all linked</div>
         <div><b>3 Dimensions</b>Mind, Body and Life</div>
-        <div><b>4 Tools in 1</b>Planner, Agenda, Budget, Journal</div>
+        <div><b>4 Tools in 1</b>Vision Planner, Agenda, Budget, Journal</div>
         <div><b>BYO Cloud</b>Your own cloud drive</div>
         <div><b>{site.price} Once</b>No Subscription for Local or BYO Cloud</div>
       </div>
@@ -257,7 +257,7 @@ export default function Home() {
         <div className="wrap">
           <div className="head">
             <div className="eyebrow">Four Tools, One System</div>
-            <h2>Planner, Agenda, Budget and Journal</h2>
+            <h2>Vision Planner, Agenda, Budget and Journal</h2>
             <p>Each tool is useful on its own. Together they share one plan, so nothing lives in isolation.</p>
           </div>
           {fourTools.map((f, i) => {

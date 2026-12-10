@@ -263,3 +263,6 @@ footer .legal{margin-top:18px;font-size:13px;color:#7d7b90}
 .prose h3{color:#fff;font-size:21px;margin:0 0 12px}
 .prose.two{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:48px}
 @media(max-width:860px){.prose.two{grid-template-columns:1fr;gap:20px}}
+
+.diagram.cyclepic{margin-top:0;margin-bottom:56px}
+.prose.practice{margin-top:40px}

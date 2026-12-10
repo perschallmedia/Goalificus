@@ -15,12 +15,6 @@ const tools = [
   { c: "violet", t: "Journal", s: "Reflect and improve.", p: "Capture experiences, evaluate progress, and learn from your results through your Daily Journal and Fitness Journal." },
 ];
 
-const cycle = [
-  ["Plan", "Set the Goals, Plans and Tasks that serve your Vision."],
-  ["Act", "Work today\u2019s Tasks from your Agenda."],
-  ["Reflect", "Write what moved forward and what got in the way."],
-  ["Improve", "Adjust the plan, then start the next round."],
-];
 
 
 const views = [
@@ -166,8 +160,10 @@ export default function Home() {
             <p>Each level works on a different horizon. Your Vision and its Eras look years ahead, Goals give each Era its targets, Plans and Phases cover the coming months and weeks, and Projects and Tasks fill your days. Most tools handle only one of these horizons, so the long view and the daily work drift apart. Goalificus keeps them on a single thread, so today&rsquo;s smallest Task and your biggest ambition are always part of the same picture.</p>
             <p>The system is also built to change. Life rarely goes to plan, and when something shifts, you do not start over. You adjust the level where the change belongs and keep everything else intact. A missed week becomes a rescheduled Task, a method that is not working becomes a revised Plan, and a new priority becomes a new Goal within your Vision.</p>
           </div>
-          <div className="diagram narrow small">
-            <Image src="/img/triple-loop-learning.jpg" alt="Each level answers why for the one below it, from Vision to Tasks, within Mind, Body and Life. The Journal closes the loop with Single, Double and Triple Loop Learning, and a continuous cycle of Plan, Act, Reflect and Improve" width={603} height={653} sizes="(max-width: 700px) 100vw, 640px" />
+          <div className="prose practice">
+            <h3 className="h3big">Each level answers &ldquo;why&rdquo; for the one below it</h3>
+            <p>Your Vision sits at the center. Each Goal serves the Vision, each Plan serves a Goal, Phases run a Plan in stages, Projects hold the work, and Tasks put it on your calendar. Because every item is linked to its parent, a Task is never just a chore. It is the smallest step toward the life you described.</p>
+            <p>Around the plan sit Mind, Body and Life, with the habits, routines, connection and energy that keep you going.</p>
           </div>
         </div>
       </section>
@@ -180,11 +176,9 @@ export default function Home() {
             <h2>Plan. Act. Reflect. Improve.</h2>
             <p>Turn your vision into real progress through a continuous cycle of execution and learning.</p>
           </div>
-          <ol className="cycle four">
-            {cycle.map(([t, d], i) => (
-              <li key={t} className={`c${i}`}><span className="n">{i + 1}</span><b>{t}</b><p>{d}</p></li>
-            ))}
-          </ol>
+          <div className="diagram narrow small cyclepic">
+            <Image src="/img/triple-loop-learning.jpg" alt="Each level answers why for the one below it, from Vision to Tasks, within Mind, Body and Life. The Journal closes the loop with Single, Double and Triple Loop Learning, and a continuous cycle of Plan, Act, Reflect and Improve" width={603} height={653} sizes="(max-width: 700px) 100vw, 640px" />
+          </div>
           <div className="twoway">
             <h3>A Two-Way Connection</h3>
             <p className="tw-lead">You are not just checking off Tasks. You can trace any action back to its purpose, then use what you have learned to refine the plan.</p>

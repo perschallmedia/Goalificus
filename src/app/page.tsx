@@ -239,14 +239,14 @@ export default function Home() {
           </div>
           <div className="sorts">
             <div className="sort">
-              <div className="chips"><span className="chip">Goals</span><span className="chip">Plans</span><span className="chip">Tasks</span></div>
-              <h3>GPT Grouping</h3>
-              <p>Sort by the plan itself: Goals by Era, Plans by Goal, and Projects and Tasks by the Plan they serve.</p>
+              <div className="chips"><span className="chip">Goals</span><span className="chip">Plans</span><span className="chip">Projects</span><span className="chip">Tasks</span></div>
+              <h3>Direction Grouping (VGPPT)</h3>
+              <p>Sort by the plan itself, following Vision, Goals, Plans, Projects and Tasks: Goals by Era, Plans by Goal, Projects by Plan, and Tasks by the Project or Plan they serve.</p>
             </div>
             <div className="sort">
               <div className="chips"><span className="chip mind">Mind</span><span className="chip body">Body</span><span className="chip life">Life</span></div>
-              <h3>MBL Grouping</h3>
-              <p>Flip one switch to sort everything by Mind, Body and Life, and see at a glance where your effort is going.</p>
+              <h3>Dimension Grouping (MBL)</h3>
+              <p>Flip the same switch to sort everything by the three Dimensions, Mind, Body and Life, and see at a glance where your effort is going.</p>
             </div>
           </div>
         </div>

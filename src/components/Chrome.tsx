@@ -17,7 +17,10 @@ export function SiteHeader() {
           <li><Link href="/download">Download</Link></li>
           <li><Link href="/#questions">Questions</Link></li>
         </ul>
-        <Link className="btn pri sm" href="/pricing">Buy for {site.price}</Link>
+        <div className="nav-cta">
+          <Link className="nav-signin" href="/account" data-testid="nav-signin">Sign In</Link>
+          <Link className="btn pri sm" href="/pricing">Buy for {site.price}</Link>
+        </div>
       </nav>
     </div>
   );

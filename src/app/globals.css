@@ -12,6 +12,10 @@ h1,h2,h3,h4{letter-spacing:-.01em;line-height:1.1}
 .nav .logo img{height:46px;width:auto;display:block}
 .nav ul{display:flex;gap:34px;list-style:none;padding:0;color:var(--muted);font-weight:500}
 .nav ul a{text-decoration:none}.nav ul a:hover{color:var(--text)}
+.nav-cta{display:flex;align-items:center;gap:22px}
+.nav-signin{color:var(--muted);font-weight:600;text-decoration:none;white-space:nowrap}.nav-signin:hover{color:var(--text)}
+.nav-cta .btn{white-space:nowrap}
+@media (max-width:420px){.nav-cta{gap:12px}.nav-signin{font-size:14px}.nav-cta .btn.sm{padding:9px 13px;font-size:13px}}
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;color:var(--text);border:1px solid var(--line);background:#14141c;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s,background .15s}
 .btn:hover{background:#1b1b26}

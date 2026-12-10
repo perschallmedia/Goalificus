@@ -153,8 +153,8 @@ export default function Home() {
             <h2>Six Levels, One Direction</h2>
             <p>Vision, Goals, Plans, Phases, Projects and Tasks work as one system. Planning moves outward from your Vision to daily action, and feedback from your Journal flows back in.</p>
           </div>
-          <div className="diagram narrow">
-            <Image src="/img/goalificus-system.jpg" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={768} height={512} sizes="(max-width: 1248px) 100vw, 1200px" />
+          <div className="diagram">
+            <Image src="/img/goalificus-system.jpg" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={3070} height={2048} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
           <div className="prose">
             <p>Each level works on a different horizon. Your Vision and its Eras look years ahead, Goals give each Era its targets, Plans and Phases cover the coming months and weeks, and Projects and Tasks fill your days. Most tools handle only one of these horizons, so the long view and the daily work drift apart. Goalificus keeps them on a single thread, so today&rsquo;s smallest Task and your biggest ambition are always part of the same picture.</p>
@@ -177,7 +177,7 @@ export default function Home() {
             <p>Turn your vision into real progress through a continuous cycle of execution and learning.</p>
           </div>
           <div className="diagram narrow small cyclepic">
-            <Image src="/img/triple-loop-learning.jpg" alt="Each level answers why for the one below it, from Vision to Tasks, within Mind, Body and Life. The Journal closes the loop with Single, Double and Triple Loop Learning, and a continuous cycle of Plan, Act, Reflect and Improve" width={603} height={653} sizes="(max-width: 700px) 100vw, 640px" />
+            <Image src="/img/triple-loop-learning.jpg" alt="Each level answers why for the one below it, from Vision to Tasks, within Mind, Body and Life. The Journal closes the loop with Single, Double and Triple Loop Learning, and a continuous cycle of Plan, Act, Reflect and Improve" width={2410} height={2612} sizes="(max-width: 800px) 100vw, 760px" />
           </div>
           <div className="twoway">
             <h3>A Two-Way Connection</h3>

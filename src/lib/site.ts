@@ -2,6 +2,8 @@
 export const site = {
   name: "Goalificus",
   url: "https://goalificus.com",
+  // Account page server (Goalificus license server on Supabase).
+  accountApi: "https://exskvrnqznaymfmnfghr.supabase.co/functions/v1/account",
   company: "Seeravora LLC",
   companyState: "Illinois",
   supportEmail: "support@goalificus.com",

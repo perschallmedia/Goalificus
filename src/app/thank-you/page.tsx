@@ -15,6 +15,7 @@ export default function Page() {
         <li>Paste your license key and choose Activate.</li>
       </ul>
       <p>You can activate the same key on up to {site.computers} of your computers. Everything you entered during the trial stays exactly where it is.</p>
+      <p>You can see your license and the computers using it anytime on your <Link href="/account">Account page</Link>, which you sign into with an emailed link.</p>
       <p>No email after 15 minutes? Check your spam folder, then write to <Mail />.</p>
     </Doc>
   );

@@ -298,3 +298,5 @@ footer .legal{margin-top:18px;font-size:13px;color:#7d7b90}
 .acct-lost{margin-top:8px}
 .acct-newkey{border-color:#6d5ce7}
 .acct-key{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(15px,2.6vw,20px);letter-spacing:1px;text-align:center;background:#1d1b2b;border:1px solid #6d5ce7;border-radius:12px;padding:16px;margin:4px 0 16px;overflow-wrap:anywhere}
+.diagram.cyclepic{margin-top:0;margin-bottom:56px}
+.prose.practice{margin-top:40px}

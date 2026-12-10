@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { TryButton, BuyLink } from "./Buttons";
+import { BuyButton } from "./BuyButton";
 
 export function Pricing({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
   const H = headingLevel;
@@ -37,7 +38,7 @@ export function Pricing({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" })
               <li>Email support</li>
             </ul>
             {site.checkoutLive ? (
-              <a className="btn pri" href="#buy" data-paddle-checkout>Buy Now for {site.price}</a>
+              <BuyButton />
             ) : (
               <>
                 <span className="btn pri" aria-disabled="true">Buy Now for {site.price}</span>

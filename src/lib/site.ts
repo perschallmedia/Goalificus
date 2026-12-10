@@ -9,8 +9,8 @@ export const site = {
   trialDays: 7,
   computers: 3,
   refundDays: 30,
-  // Turned on once Paddle approves the domain and checkout is connected.
-  checkoutLive: false,
+  // Checkout turns on when the Paddle settings below are present (see paddle).
+  checkoutLive: Boolean(process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN && process.env.NEXT_PUBLIC_PADDLE_PRICE_ID),
   // Filled in when the signed installers are published.
   downloads: {
     mac: null as string | null,
@@ -18,4 +18,11 @@ export const site = {
     linux: null as string | null,
   },
   lastUpdated: "December 7, 2026",
+};
+
+// Paddle checkout settings come from Vercel environment variables.
+export const paddle = {
+  env: (process.env.NEXT_PUBLIC_PADDLE_ENV === "production" ? "production" : "sandbox") as "production" | "sandbox",
+  clientToken: process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN ?? "",
+  priceId: process.env.NEXT_PUBLIC_PADDLE_PRICE_ID ?? "",
 };

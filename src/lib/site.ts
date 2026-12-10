@@ -10,7 +10,7 @@ export const site = {
   computers: 3,
   refundDays: 30,
   // Checkout turns on when the Paddle settings below are present (see paddle).
-  checkoutLive: Boolean(process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN && process.env.NEXT_PUBLIC_PADDLE_PRICE_ID),
+  checkoutLive: Boolean(process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN?.trim() && process.env.NEXT_PUBLIC_PADDLE_PRICE_ID?.trim()),
   // Filled in when the signed installers are published.
   downloads: {
     mac: null as string | null,
@@ -22,7 +22,7 @@ export const site = {
 
 // Paddle checkout settings come from Vercel environment variables.
 export const paddle = {
-  env: (process.env.NEXT_PUBLIC_PADDLE_ENV === "production" ? "production" : "sandbox") as "production" | "sandbox",
-  clientToken: process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN ?? "",
-  priceId: process.env.NEXT_PUBLIC_PADDLE_PRICE_ID ?? "",
+  env: (process.env.NEXT_PUBLIC_PADDLE_ENV?.trim() === "production" ? "production" : "sandbox") as "production" | "sandbox",
+  clientToken: (process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN ?? "").trim(),
+  priceId: (process.env.NEXT_PUBLIC_PADDLE_PRICE_ID ?? "").trim(),
 };

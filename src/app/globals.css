@@ -139,6 +139,7 @@ footer .legal{margin-top:18px;font-size:13px;color:#7d7b90}
 /* Methodology sections */
 .diagram{border-radius:18px;overflow:hidden;border:1px solid #2d2d3b;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 1px rgba(155,108,245,.12);background:#05050a}
 .diagram img{display:block;width:100%;height:auto}
+.diagram.narrow{max-width:960px;margin-left:auto;margin-right:auto}.diagram.narrow.small{max-width:640px;margin-top:56px}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
 .tc{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--p);border-radius:16px;padding:26px}
 .tc.blue{border-top-color:var(--b)}.tc.gold{border-top-color:#f2c14e}

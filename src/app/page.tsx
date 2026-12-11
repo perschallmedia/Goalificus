@@ -79,7 +79,7 @@ export default function Home() {
         </div>
         <div className="window">
           <div className="bar"><i style={{ background: "#ff5f57" }} /><i style={{ background: "#febc2e" }} /><i style={{ background: "#28c840" }} /><span>Goalificus: Agenda on an ultrawide display</span></div>
-          <Image src="/img/ultrawide.png" alt="Goalificus on an ultrawide display with the Agenda, Flow View and Context Descriptions side by side" width={4771} height={1233} priority sizes="(max-width: 1440px) 100vw, 1360px" />
+          <Image src="/img/ultrawide.png" alt="Goalificus on an ultrawide display with the Agenda, Flow View and Context Descriptions side by side" width={4837} height={1290} priority sizes="(max-width: 1440px) 100vw, 1360px" />
         </div>
       </header>
 
@@ -120,7 +120,7 @@ export default function Home() {
             <p>Goalificus is built on one core structure: a Direction to follow, the Dimensions of your life it covers, and three tools that turn it into daily action.</p>
           </div>
           <div className="diagram">
-            <Image src="/img/goalificus-overview.png" alt="Goalificus Overview: Direction from Vision to Tasks, Dimensions of Mind, Body and Life, and the Agenda, Budget and Journal tools with Triple Loop Learning" width={1536} height={1024} sizes="(max-width: 1248px) 100vw, 1200px" />
+            <Image src="/img/goalificus-overview.png" alt="Goalificus Overview: Direction from Vision to Tasks, Dimensions of Mind, Body and Life, and the Agenda, Budget and Journal tools with Triple Loop Learning" width={2500} height={1667} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
           <div className="prose two">
             <div>
@@ -154,7 +154,7 @@ export default function Home() {
             <p>Vision, Goals, Plans, Phases, Projects and Tasks work as one system. Planning moves outward from your Vision to daily action, and feedback from your Journal flows back in.</p>
           </div>
           <div className="diagram">
-            <Image src="/img/goalificus-system.jpg" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={3070} height={2048} sizes="(max-width: 1248px) 100vw, 1200px" />
+            <Image src="/img/goalificus-system.png" alt="The Goalificus System: Vision and Eras at the center, surrounded by Goals, Plans, Projects and Tasks, within Mind, Body and Life, with a Plan, Act, Reflect, Improve cycle and Triple Loop Learning" width={2500} height={1559} sizes="(max-width: 1248px) 100vw, 1200px" />
           </div>
           <div className="prose">
             <p>Each level works on a different horizon. Your Vision and its Eras look years ahead, Goals give each Era its targets, Plans and Phases cover the coming months and weeks, and Projects and Tasks fill your days. Most tools handle only one of these horizons, so the long view and the daily work drift apart. Goalificus keeps them on a single thread, so today&rsquo;s smallest Task and your biggest ambition are always part of the same picture.</p>
@@ -177,7 +177,7 @@ export default function Home() {
             <p>Turn your vision into real progress through a continuous cycle of execution and learning.</p>
           </div>
           <div className="diagram narrow small cyclepic">
-            <Image src="/img/triple-loop-learning.jpg" alt="Each level answers why for the one below it, from Vision to Tasks, within Mind, Body and Life. The Journal closes the loop with Single, Double and Triple Loop Learning, and a continuous cycle of Plan, Act, Reflect and Improve" width={2410} height={2612} sizes="(max-width: 800px) 100vw, 760px" />
+            <Image src="/img/triple-loop-learning.png" alt="Each level answers why for the one below it, from Vision to Tasks, within Mind, Body and Life. The Journal closes the loop with Single, Double and Triple Loop Learning, and a continuous cycle of Plan, Act, Reflect and Improve" width={2500} height={2600} sizes="(max-width: 800px) 100vw, 760px" />
           </div>
           <div className="twoway">
             <h3>A Two-Way Connection</h3>
@@ -210,14 +210,14 @@ export default function Home() {
           <div className="views3">
             {views.map(([img, t, d]) => (
               <div className="vcard" key={img}>
-                <Image src={`/img/${img}.png`} alt={`${t} in Goalificus`} width={1853} height={1250} sizes="(max-width: 1024px) 100vw, 400px" />
+                <Image src={`/img/${img}.png`} alt={`${t} in Goalificus`} width={1858} height={1290} sizes="(max-width: 1024px) 100vw, 400px" />
                 <div><h3>{t}</h3><p>{d}</p></div>
               </div>
             ))}
           </div>
           <div className="sorts">
             <div className="sort">
-              <div className="chips"><span className="chip">Goals</span><span className="chip">Plans</span><span className="chip">Projects</span><span className="chip">Tasks</span></div>
+              <div className="chips"><span className="chip">Vision</span><span className="chip">Goals</span><span className="chip">Plans</span><span className="chip">Projects</span><span className="chip">Tasks</span></div>
               <h3>Direction Grouping (VGPPT)</h3>
               <p>Sort by the plan itself, following Vision, Goals, Plans, Projects and Tasks: Goals by Era, Plans by Goal, Projects by Plan, and Tasks by the Project or Plan they serve.</p>
             </div>

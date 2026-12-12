@@ -43,9 +43,9 @@ const fourTools = [
     points: ["Bills grouped by category with monthly totals", "Weekly, every-2-weeks and monthly repeats", "Totals by person, with planned savings"],
   },
   {
-    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 2330, h: 1162,
+    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 1420, h: 1468,
     text: "The Daily Journal asks what moved forward, what got in the way and what you will adjust. The Fitness Journal records diet, exercise and progress beside your own fitness plan picture.",
-    alt: "The Journal tab with Daily and Fitness entries and a Fitness Plan picture panel",
+    alt: "The Journal tab with Daily and Fitness entries in bold, italic and underline, font and size choices, and a Fitness Plan picture panel",
     points: ["Daily Journal and Fitness Journal", "Links to the Goals, Plans and Tasks they affect", "Search every entry by text, month or year"],
   },
 ];

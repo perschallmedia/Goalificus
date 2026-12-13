@@ -10,7 +10,7 @@ export default function Page() {
       <p>These terms are an agreement between you and {site.company} (&ldquo;we&rdquo;, &ldquo;us&rdquo;), the company behind Goalificus. They cover the Goalificus website and the Goalificus desktop app. By downloading, installing or buying Goalificus, you agree to these terms.</p>
 
       <h2>Who sells Goalificus</h2>
-      <p>Goalificus is a product of {site.company}. Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns. Paddle&apos;s own <a href="https://www.paddle.com/legal/checkout-buyer-terms" rel="noopener">buyer terms</a> apply to your purchase.</p>
+      <p>Goalificus is an assumed business name of {site.company}, an {site.companyState} limited liability company, registered with the {site.companyState} Secretary of State. Our order process is conducted by our online reseller Paddle.com, which is the Merchant of Record for all our orders. Paddle handles payment processing, billing, applicable transaction taxes and refunds. {site.company} provides software technical support and product assistance at <Mail />. Paddle&apos;s own <a href="https://www.paddle.com/legal/checkout-buyer-terms" rel="noopener">buyer terms</a> apply to your purchase.</p>
 
       <h2>The free trial</h2>
       <p>Every copy of Goalificus starts with a free {site.trialDays}-day trial with every feature. No account, email address or payment is needed. When the trial ends, Goalificus switches to read-only: you can still open, view and back up everything you entered, but you cannot add or change entries until you enter a license key. We never delete your data when a trial ends.</p>
@@ -32,6 +32,9 @@ export default function Page() {
         <li>Reverse engineer the app, except where the law gives you that right regardless of this agreement.</li>
       </ul>
       <p>We may deactivate a license key that has been shared publicly or used against these terms, after giving notice where reasonable.</p>
+
+      <h2>Ownership of the software</h2>
+      <p>Goalificus is licensed to you, not sold. {site.company} keeps all rights, title and interest in the software, its design, text, pictures and logos, except the license rights expressly granted in these terms.</p>
 
       <h2>Your data</h2>
       <p>Everything you enter in Goalificus belongs to you. It is stored on your own computer, or in your own cloud storage account if you turn on BYO Cloud. We do not receive or store your Visions, Tasks, Budget figures, Journal entries or pictures. See our <Link href="/privacy">Privacy Policy</Link> for the small amount of license information the app sends us. You are responsible for keeping backups; the app includes a backup feature to help.</p>
@@ -61,7 +64,7 @@ export default function Page() {
       <p>We may update these terms. The date at the top shows the latest version. Changes do not reduce what you already paid for under an earlier version.</p>
 
       <h2>Contact</h2>
-      <p>{site.company}, an {site.companyState} limited liability company and the maker of Goalificus. Email <Mail />.</p>
+      <p>Goalificus is an assumed name of {site.company}, an {site.companyState} limited liability company. Email <Mail />.</p>
     </Doc>
   );
 }

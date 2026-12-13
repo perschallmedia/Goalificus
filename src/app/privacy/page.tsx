@@ -7,6 +7,7 @@ export default function Page() {
   return (
     <Doc eyebrow="Legal" title="Privacy Policy">
       <p>Goalificus is built so your life plan stays yours. This policy explains what {site.company}, the company behind Goalificus, collects and why. The short version: we never receive what you write in the app.</p>
+      <p>This policy covers the Goalificus website and the Goalificus app with Local Storage and BYO Cloud. If we later offer an optional Managed Cloud service, it will have its own privacy and service terms describing how it hosts, syncs, secures and retains data, and you will see them before you choose it.</p>
 
       <h2>What stays on your computer</h2>
       <p>Your Visions, Eras, Goals, Plans, Projects, Tasks, Agenda, Budget figures, Journal entries and pictures are stored only on your computer, or in your own Google Drive, iCloud Drive or OneDrive account if you turn on BYO Cloud. We cannot see or access them.</p>
@@ -14,15 +15,15 @@ export default function Page() {
       <h2>What the app sends us</h2>
       <p>To run the free trial and the {site.computers}-computer license limit, the app sends a small amount of information to our license server:</p>
       <ul>
-        <li><b>During the trial:</b> an anonymous computer ID (a one-way code that identifies the computer without revealing anything about it), a computer name you can change, the platform (Mac, Windows or Linux) and the app version. No email address or name.</li>
-        <li><b>After you buy:</b> the same information plus your license key, so we can confirm the license and show your computers in your account.</li>
+        <li><b>During the trial:</b> a pseudonymous computer ID (a one-way code that identifies the computer without revealing anything else about it), a computer name you can change, the platform (Mac, Windows or Linux) and the app version. It does not name you or include your email address.</li>
+        <li><b>After you buy:</b> the same information plus your license key, so the computer ID becomes associated with your license and we can confirm the license and show your computers in your account.</li>
       </ul>
 
       <h2>What we collect when you buy</h2>
       <p>Paddle.com, our reseller and merchant of record, handles checkout. Paddle collects your payment details, name, email address and country, and processes them under its own <a href="https://www.paddle.com/legal/privacy" rel="noopener">privacy policy</a>. Paddle shares your email address, country and order details with us so we can send your license key, provide support and process refunds. We never receive your full card details.</p>
 
       <h2>The website</h2>
-      <p>The website does not use advertising or tracking cookies. Our hosting provider keeps standard server logs, such as IP address, browser type and the pages requested, for security and to keep the site running. If you sign in to your account, we use a necessary cookie to keep you signed in.</p>
+      <p>The website does not use advertising or tracking cookies. Our hosting providers keep standard server logs, such as IP address, browser type and the pages requested, for security and to keep the site running. If you sign in to your account, we use a necessary cookie to keep you signed in.</p>
 
       <h2>How we use information</h2>
       <ul>

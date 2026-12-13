@@ -8,7 +8,7 @@ export const site = {
   price: "$19.99",
   trialDays: 7,
   computers: 3,
-  refundDays: 30,
+  refundDays: 14,
   // Turned on once Paddle approves the domain and checkout is connected.
   checkoutLive: false,
   // Filled in when the signed installers are published.
@@ -17,5 +17,5 @@ export const site = {
     windows: null as string | null,
     linux: null as string | null,
   },
-  lastUpdated: "December 7, 2026",
+  lastUpdated: "December 13, 2026",
 };

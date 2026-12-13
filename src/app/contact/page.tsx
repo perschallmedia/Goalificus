@@ -7,7 +7,7 @@ export const metadata: Metadata = {};
 export default function Page() {
   return (
     <Doc eyebrow="Support" title="Contact Us" updated={false}>
-      <p>Questions about Goalificus, your license or a purchase? We are happy to help.</p>
+      <p>Questions about Goalificus or your license? Email us for software support. We are happy to help.</p>
       <div className="card">
         <p><b>Email:</b> <Mail /></p>
         <p style={{ margin: 0 }}>We aim to reply within two business days.</p>
@@ -17,7 +17,7 @@ export default function Page() {
         <li><Link href="/download">Download Goalificus</Link></li>
         <li><Link href="/pricing">Pricing and licensing</Link></li>
         <li><Link href="/refund-policy">Refund Policy</Link></li>
-        <li>Order and receipt questions: <a href="https://paddle.net" rel="noopener">paddle.net</a></li>
+        <li>Billing, receipt and refund questions (handled by Paddle): <a href="https://paddle.net" rel="noopener">paddle.net</a></li>
       </ul>
       <p className="fine">Goalificus is a product of {site.company}.</p>
     </Doc>

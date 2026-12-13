@@ -10,7 +10,7 @@ export const site = {
   price: "$19.99",
   trialDays: 7,
   computers: 3,
-  refundDays: 30,
+  refundDays: 14,
   // Checkout turns on when the Paddle settings below are present (see paddle).
   checkoutLive: Boolean(process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN?.trim() && process.env.NEXT_PUBLIC_PADDLE_PRICE_ID?.trim()),
   // Filled in when the signed installers are published.
@@ -19,7 +19,7 @@ export const site = {
     windows: null as string | null,
     linux: null as string | null,
   },
-  lastUpdated: "December 7, 2026",
+  lastUpdated: "December 13, 2026",
 };
 
 // Paddle checkout settings come from Vercel environment variables.

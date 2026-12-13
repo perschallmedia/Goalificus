@@ -21,7 +21,7 @@ export default function Page() {
       <p>When a refund is issued, the license key is deactivated and Goalificus returns to read-only on your computers. Your data is never deleted, and you can still view and back it up.</p>
 
       <h2>After {site.refundDays} days</h2>
-      <p>After {site.refundDays} days we may still issue a refund where the app does not work as described and we cannot fix the problem, or where the law requires it.</p>
+      <p>After {site.refundDays} days we may still issue a refund where the app does not work as described and we cannot fix the problem, or where the law requires it. Nothing in this policy limits any mandatory consumer protection, cancellation, withdrawal or refund rights you have under the law where you live.</p>
 
       <h2>Try before you buy</h2>
       <p>Every download includes a free {site.trialDays}-day trial with every feature, so you can be sure Goalificus fits before you pay.</p>

@@ -5,8 +5,14 @@ import { Pricing, Compare, Faq } from "@/components/Sections";
 import { Download } from "@/components/Download";
 
 const apps = [
-  ["Todoist Pro", "Tasks", "$60"], ["TickTick Premium", "Tasks and habits", "$49.99"],
-  ["Notion Plus", "Notes and pages", "$120"], ["YNAB", "Budget", "$109"],
+  ["Todoist Pro", "Tasks, without the bigger picture", "$60"], ["TickTick Premium", "Tasks and habits", "$49.99"],
+  ["Notion Plus", "Pages you assemble yourself", "$120"], ["YNAB", "A budgeting method to learn", "$109"],
+];
+
+const dims = [
+  { c: "var(--b)", cue: "In complete silence", big: "Your MIND.", p: "All that remains are your thoughts and feelings. Your personality, your memories, your ambitions and your dreams. Everything that makes you who you are.", chips: ["Thoughts", "Memories", "Dreams"] },
+  { c: "var(--o)", cue: "Now open your eyes", big: "Your BODY.", p: "Your hands, your arms, your legs. A slight headache, some tension in your shoulders. You become aware of your health, your energy and your strength.", chips: ["Health", "Energy", "Strength"] },
+  { c: "var(--g)", cue: "Look around the kitchen", big: "Your LIFE.", p: "Bills waiting to be paid. Work clothes on a chair. A calendar full of commitments. A home, a career, relationships and dreams that reach far beyond this moment.", chips: ["Home", "Career", "Family", "Money"] },
 ];
 
 const tools = [
@@ -91,22 +97,60 @@ export default function Home() {
         <div><b>{site.price} Once</b>No Subscription for Local or BYO Cloud</div>
       </div>
 
-      {/* 2. The Problem */}
-      <section>
+      {/* 2. Intro story: Mind, Body, Life, then the problem */}
+      <section className="story" aria-labelledby="story-h">
         <div className="wrap">
           <div className="head">
-            <div className="eyebrow">The problem</div>
-            <h2>Your life is spread across apps that never talk</h2>
-            <p>Your goals sit in a notebook, your tasks in a to-do app, your bills in a budgeting app and your reflections somewhere else. None of them can tell you whether today&apos;s work moves your life forward.</p>
+            <div className="eyebrow">Before any software</div>
+            <h2 id="story-h">Close your eyes. <span className="grad">Now look around.</span></h2>
+            <p>Strip everything else away and three things remain, each one yours to look after.</p>
           </div>
-          <div className="problem">
-            {apps.map(([a, w, c]) => (
-              <div className="pc" key={a}><div className="app">{a}</div><div className="what">{w}</div><div className="cost">{c} every year</div></div>
+          <div className="dims3">
+            {dims.map((d) => (
+              <div className="dc" style={{ "--c": d.c } as React.CSSProperties} key={d.big}>
+                <div className="cue">{d.cue}</div>
+                <div className="big">{d.big}</div>
+                <p>{d.p}</p>
+                <div className="dchips">{d.chips.map((x) => <span key={x}>{x}</span>)}</div>
+              </div>
             ))}
           </div>
-          <div className="sumline">
-            <span>A to-do app plus a budget app:</span><span className="strike">$169 a year</span>
-            <span>Goalificus does both, plus more:</span><span className="ours">{site.price} once</span>
+
+          <div className="link">
+            <svg viewBox="0 0 400 360" role="img" aria-label="Three overlapping circles labeled Mind, Body and Life">
+              <circle cx="148" cy="140" r="100" fill="rgba(58,160,240,.12)" stroke="#3aa0f0" strokeWidth="3" />
+              <circle cx="252" cy="140" r="100" fill="rgba(243,154,59,.12)" stroke="#f39a3b" strokeWidth="3" />
+              <circle cx="200" cy="228" r="100" fill="rgba(60,207,122,.12)" stroke="#3ccf7a" strokeWidth="3" />
+              <text x="106" y="124" fill="#3aa0f0" fontWeight="800" fontSize="24" textAnchor="middle">MIND</text>
+              <text x="294" y="124" fill="#f39a3b" fontWeight="800" fontSize="24" textAnchor="middle">BODY</text>
+              <text x="200" y="290" fill="#3ccf7a" fontWeight="800" fontSize="24" textAnchor="middle">LIFE</text>
+            </svg>
+            <div>
+              <h3>Three interconnected dimensions of your existence</h3>
+              <p>Each demands attention, and each influences the others. <b>A poor night of sleep shows up at work. A money worry shows up in your sleep.</b> A goal that matters to your mind stalls when your body or your home has no room for it.</p>
+              <p>And somehow you are expected to manage all of it, <b>competently, intelligently and purposefully</b>, with tools that treat it as one long list.</p>
+            </div>
+          </div>
+
+          <div className="need">
+            <h3>You need more than a to-do list.<br /><span className="grad">You need a system.</span></h3>
+            <p className="then">So you have tried the apps. Your goals sit in a notebook, your tasks in a to-do app, your bills in a budgeting app and your reflections somewhere else. None of them can tell you whether today&apos;s work moves your life forward.</p>
+            <div className="appsplit">
+              <div className="col">
+                <div className="colhead"><b>Too simple</b><span>Does one job and stops there</span></div>
+                {apps.slice(0, 2).map(([a, w, c]) => <div className="ac" key={a}><div><div className="app">{a}</div><div className="wh">{w}</div></div><div className="cost">{c}<small>every year</small></div></div>)}
+              </div>
+              <div className="vs" aria-hidden="true">+</div>
+              <div className="col">
+                <div className="colhead"><b>Too complicated</b><span>You build it, or you learn it</span></div>
+                {apps.slice(2).map(([a, w, c]) => <div className="ac" key={a}><div><div className="app">{a}</div><div className="wh">{w}</div></div><div className="cost">{c}<small>every year</small></div></div>)}
+              </div>
+            </div>
+            <div className="sumline">
+              <span>A to-do app plus a budget app:</span><span className="strike">$169 a year</span>
+              <span>Goalificus does both, plus more:</span><span className="ours">{site.price} once</span>
+            </div>
+            <p className="adapt">Your software should adapt to <span className="grad">your life.</span></p>
           </div>
         </div>
       </section>

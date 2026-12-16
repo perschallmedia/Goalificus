@@ -151,6 +151,7 @@ export default function Home() {
               <span>Goalificus does both, plus more:</span><span className="ours">{site.price} once</span>
             </div>
             <p className="adapt">Your software should adapt to <span className="grad">your life.</span></p>
+            <p className="adapt2">Not the other way around.</p>
           </div>
         </div>
       </section>

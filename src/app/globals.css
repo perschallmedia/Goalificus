@@ -337,3 +337,4 @@ footer .legal{margin-top:18px;font-size:13px;color:#7d7b90}
 .need .sumline{margin-top:30px}
 @media(max-width:900px){.appsplit{grid-template-columns:1fr}.appsplit .vs{display:none}}
 @media(max-width:900px){.dims3,.link,.need .twocards{grid-template-columns:1fr}.link{gap:28px}}
+.need .adapt2{margin-top:10px;font-size:clamp(20px,2.4vw,28px);font-weight:600;color:var(--muted)}

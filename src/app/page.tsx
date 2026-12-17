@@ -49,10 +49,10 @@ const fourTools = [
     points: ["Bills grouped by category with monthly totals", "Weekly, every-2-weeks and monthly repeats", "Totals by person, with planned savings"],
   },
   {
-    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 1420, h: 1468,
-    text: "The Daily Journal asks what moved forward, what got in the way and what you will adjust. The Fitness Journal records diet, exercise and progress beside your own fitness plan picture.",
-    alt: "The Journal tab with Daily and Fitness entries in bold, italic and underline, font and size choices, and a Fitness Plan picture panel",
-    points: ["Daily Journal and Fitness Journal", "Links to the Goals, Plans and Tasks they affect", "Search every entry by text, month or year"],
+    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 1431, h: 1643,
+    text: "The Progress Journal walks you through what happened, what worked, what did not and why, then asks the three Triple Loop questions. The Fitness Journal does the same for diet, exercise and progress, beside your own written plan and picture.",
+    alt: "The Journal tab with four sub-tabs, the guided Progress Journal form and the Where each answer goes guide",
+    points: ["Daily, Weekly and Monthly reviews", "Save and Make Changes edits your Agenda", "A Fitness Journal and Fitness Plan of your own"],
   },
 ];
 

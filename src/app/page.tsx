@@ -120,7 +120,7 @@ export default function Home() {
             <h3>Three interconnected dimensions of your existence</h3>
             <p className="lede">Each demands attention, and each influences the others. <b>A poor night of sleep shows up at work. A money worry shows up in your sleep.</b></p>
             <div className="diagram narrow mblpic">
-              <Image src="/img/mind-body-life-system.jpg" alt="The Mind, Body and Life System: Mind covers knowledge, emotion, logic, communication, beliefs and values, personality and motivations. Body covers fitness, medical, hygiene, nutrition, and rest and recovery. Life covers household, social, financial, business and career, legal and recreational. Together they give clarity, energy and purpose." width={768} height={512} sizes="(max-width: 960px) 100vw, 920px" />
+              <a href="/img/mind-body-life-system.png" target="_blank" rel="noopener noreferrer" aria-label="Open the Mind, Body and Life System picture at full size" className="mblzoom"><Image src="/img/mind-body-life-system.png" alt="The Mind, Body and Life System: Mind covers knowledge, emotion, logic, communication, beliefs and values, personality and motivations. Body covers fitness, medical, hygiene, nutrition, and rest and recovery. Life covers household, social, financial, business and career, legal and recreational. Together they give clarity, energy and purpose." width={2500} height={1667} sizes="(max-width: 1248px) 100vw, 1200px" /></a>
             </div>
             <div className="mblnotes">
               <div style={{ "--c": "var(--b)" } as React.CSSProperties}><b>Mind</b><span>Goals about learning, mindset and habits of thought live here, next to the Journal reviews that test them.</span></div>

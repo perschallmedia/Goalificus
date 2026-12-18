@@ -116,19 +116,29 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="link">
-            <svg viewBox="0 0 400 360" role="img" aria-label="Three overlapping circles labeled Mind, Body and Life">
-              <circle cx="148" cy="140" r="100" fill="rgba(58,160,240,.12)" stroke="#3aa0f0" strokeWidth="3" />
-              <circle cx="252" cy="140" r="100" fill="rgba(243,154,59,.12)" stroke="#f39a3b" strokeWidth="3" />
-              <circle cx="200" cy="228" r="100" fill="rgba(60,207,122,.12)" stroke="#3ccf7a" strokeWidth="3" />
-              <text x="106" y="124" fill="#3aa0f0" fontWeight="800" fontSize="24" textAnchor="middle">MIND</text>
-              <text x="294" y="124" fill="#f39a3b" fontWeight="800" fontSize="24" textAnchor="middle">BODY</text>
-              <text x="200" y="290" fill="#3ccf7a" fontWeight="800" fontSize="24" textAnchor="middle">LIFE</text>
-            </svg>
-            <div>
-              <h3>Three interconnected dimensions of your existence</h3>
-              <p>Each demands attention, and each influences the others. <b>A poor night of sleep shows up at work. A money worry shows up in your sleep.</b> A goal that matters to your mind stalls when your body or your home has no room for it.</p>
-              <p>And somehow you are expected to manage all of it, <b>competently, intelligently and purposefully</b>, with tools that treat it as one long list.</p>
+          <div className="mbl">
+            <h3>Three interconnected dimensions of your existence</h3>
+            <p className="lede">Each demands attention, and each influences the others. <b>A poor night of sleep shows up at work. A money worry shows up in your sleep.</b></p>
+            <div className="diagram narrow mblpic">
+              <Image src="/img/mind-body-life-system.jpg" alt="The Mind, Body and Life System: Mind covers knowledge, emotion, logic, communication, beliefs and values, personality and motivations. Body covers fitness, medical, hygiene, nutrition, and rest and recovery. Life covers household, social, financial, business and career, legal and recreational. Together they give clarity, energy and purpose." width={768} height={512} sizes="(max-width: 960px) 100vw, 920px" />
+            </div>
+            <div className="mblnotes">
+              <div style={{ "--c": "var(--b)" } as React.CSSProperties}><b>Mind</b><span>Goals about learning, mindset and habits of thought live here, next to the Journal reviews that test them.</span></div>
+              <div style={{ "--c": "var(--o)" } as React.CSSProperties}><b>Body</b><span>Workouts, meals and recovery become Tasks, and the Fitness Journal and Fitness Plan keep the results beside them.</span></div>
+              <div style={{ "--c": "var(--g)" } as React.CSSProperties}><b>Life</b><span>Household, money, work and relationships. The Budget turns every bill into a reminder in your Agenda.</span></div>
+            </div>
+            <p className="after">A goal that matters to your mind stalls when your body or your home has no room for it. And somehow you are expected to manage all of it, <b>competently, intelligently and purposefully</b>, with tools that treat it as one long list.</p>
+          </div>
+
+          <div className="threeq">
+            <div className="diagram tqpic">
+              <Image src="/img/three-questions.jpg" alt="Three questions: What constitutes my existence? Mind, Body, Life. How do I direct my existence? Vision, Goals, Plans, Projects and Tasks. How do I improve my existence? Triple Loop Learning." width={624} height={411} sizes="(max-width: 900px) 100vw, 560px" />
+            </div>
+            <div className="tqtext">
+              <h3>One system answers all three</h3>
+              <p><b>What you are.</b> Every item you create is placed in Mind, Body or Life, so List View can sort your whole plan by Dimension with one switch.</p>
+              <p><b>Where you are going.</b> The same item also sits on a path from Vision down to a Task on today&apos;s Agenda, so nothing you do is cut off from why you are doing it.</p>
+              <p><b>How you get better.</b> Journal reviews ask what worked and what did not, then let you change Tasks, Plans or your Vision itself in the same sitting.</p>
             </div>
           </div>
 

@@ -38,9 +38,9 @@ const fourTools = [
   },
   {
     eyebrow: "Agenda", title: "Scheduling that fits real life", img: "agenda-calendar", w: 1457, h: 447,
-    text: "A calendar and three-day Agenda show what is due, while flexible Tasks wait in Unscheduled Tasks until their week, month or quarter.",
+    text: "A calendar and three-day Agenda show what is due, while flexible Tasks wait in Unscheduled Tasks until their week, month or quarter. A Multi-Stop Trip gathers a day of errands into one place, with a checklist for each stop and a Shopping list.",
     alt: "The calendar beside a three-day Agenda of Tasks and bills",
-    points: ["Repeats like \u201cEvery Mon, Wed & Fri\u201d or \u201cSecond Tuesday\u201d", "Seasonal Tasks, such as April through October", "Specific day, general time or flexible windows"],
+    points: ["Repeats like \u201cEvery Mon, Wed & Fri\u201d or \u201cSecond Tuesday\u201d", "Seasonal Tasks, such as April through October", "Specific day, general time or flexible windows", "Multi-Stop Trips with a checklist per stop and a Food and Non-food Shopping list"],
   },
   {
     eyebrow: "Budget", title: "A household Budget that reminds you", img: "budget", w: 1423, h: 2191, tall: true,

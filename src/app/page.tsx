@@ -11,8 +11,8 @@ const apps = [
 
 const dims = [
   { c: "var(--b)", cue: "In complete silence", big: "Your MIND.", p: "All that remains are your thoughts and feelings. Your personality, your memories, your ambitions and your dreams. Everything that makes you who you are.", chips: ["Thoughts", "Memories", "Dreams"] },
-  { c: "var(--o)", cue: "Now open your eyes", big: "Your BODY.", p: "Your hands, your arms, your legs. A slight headache, some tension in your shoulders. You become aware of your health, your energy and your strength.", chips: ["Health", "Energy", "Strength"] },
-  { c: "var(--g)", cue: "Look around the kitchen", big: "Your LIFE.", p: "Bills waiting to be paid. Work clothes on a chair. A calendar full of commitments. A home, a career, relationships and dreams that reach far beyond this moment.", chips: ["Home", "Career", "Family", "Money"] },
+  { c: "var(--o)", cue: "Open your eyes", big: "Your BODY.", p: "Your hands, your arms, your legs. A slight headache, some tension in your shoulders. You become aware of your health, your energy and your strength.", chips: ["Health", "Energy", "Strength"] },
+  { c: "var(--g)", cue: "Now look around", big: "Your LIFE.", p: "Bills waiting to be paid. Work clothes on a chair. A calendar full of commitments. A home, a career, relationships and dreams that reach far beyond this moment.", chips: ["Home", "Career", "Family", "Money"] },
 ];
 
 const tools = [
@@ -31,13 +31,13 @@ const views = [
 
 const fourTools = [
   {
-    eyebrow: "Vision Planner", title: "Plan years ahead, one Era at a time", img: "vision-tab", w: 1417, h: 920,
+    eyebrow: "Vision Planner", title: "Plan years ahead, one Era at a time", img: "vision-tab", w: 1414, h: 1161,
     text: "Divide your future into up to five Eras, such as Get Grounded, Build Momentum and Freedom and Balance. Each Era holds its Goals and a milestone that marks when you have arrived.",
     alt: "The Vision tab showing an Era with Goals grouped by Mind, Body and Life",
     points: ["Up to 5 Eras with milestones", "Goals grouped by Mind, Body and Life", "Import a ready-made roadmap to start fast"],
   },
   {
-    eyebrow: "Agenda", title: "Scheduling that fits real life", img: "agenda-calendar", w: 1457, h: 447,
+    eyebrow: "Agenda", title: "Scheduling that fits real life", img: "agenda-calendar", w: 1451, h: 722,
     text: "A calendar and three-day Agenda show what is due, while flexible Tasks wait in Unscheduled Tasks until their week, month or quarter. A Multi-Stop Trip gathers a day of errands into one place, with a checklist for each stop and a Shopping list.",
     alt: "The calendar beside a three-day Agenda of Tasks and bills",
     points: ["Repeats like \u201cEvery Mon, Wed & Fri\u201d or \u201cSecond Tuesday\u201d", "Seasonal Tasks, such as April through October", "Specific day, general time or flexible windows", "Multi-Stop Trips with a checklist per stop and a Food and Non-food Shopping list"],
@@ -49,7 +49,7 @@ const fourTools = [
     points: ["Bills grouped by category with monthly totals", "Weekly, every-2-weeks and monthly repeats", "Totals by person, with planned savings"],
   },
   {
-    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 3000, h: 3754,
+    eyebrow: "Journal", title: "Reflect, then adjust", img: "journal-tab", w: 1418, h: 1857,
     text: "The Progress Journal walks you through what happened, what worked, what did not and why, then asks the three Triple Loop questions beside the picture of the loops. The Fitness Journal does the same for diet, exercise and progress, beside your own written plan and picture.",
     alt: "The Journal tab with four sub-tabs, the guided Progress Journal form with the Triple Loop picture beside its three questions, and the Where each answer goes guide",
     points: ["Daily, Weekly and Monthly reviews", "Save and Make Changes edits your Agenda", "A Fitness Journal and Fitness Plan of your own"],
@@ -85,7 +85,7 @@ export default function Home() {
         </div>
         <div className="window">
           <div className="bar"><i style={{ background: "#ff5f57" }} /><i style={{ background: "#febc2e" }} /><i style={{ background: "#28c840" }} /><span>Goalificus: Agenda on an ultrawide display</span></div>
-          <Image src="/img/ultrawide.png" alt="Goalificus on an ultrawide display with the Agenda, Flow View and Context Descriptions side by side" width={4837} height={1290} priority sizes="(max-width: 1440px) 100vw, 1360px" />
+          <Image src="/img/ultrawide.png" alt="Goalificus on an ultrawide display with the Agenda, Flow View and Context Descriptions side by side" width={4913} height={1318} priority sizes="(max-width: 1440px) 100vw, 1360px" />
         </div>
       </header>
 
@@ -265,7 +265,7 @@ export default function Home() {
           <div className="views3">
             {views.map(([img, t, d]) => (
               <div className="vcard" key={img}>
-                <Image src={`/img/${img}.png`} alt={`${t} in Goalificus`} width={1858} height={1290} sizes="(max-width: 1024px) 100vw, 400px" />
+                <Image src={`/img/${img}.png`} alt={`${t} in Goalificus`} width={1853} height={1318} sizes="(max-width: 1024px) 100vw, 400px" />
                 <div><h3>{t}</h3><p>{d}</p></div>
               </div>
             ))}

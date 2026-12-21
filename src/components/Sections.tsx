@@ -60,7 +60,7 @@ const reasons = [
   ["Pays for itself in about six weeks", "Compared with those two subscriptions, the license is covered before your second month ends."],
   ["Helps you follow through", "Every Task traces to a Goal and your Vision, so you can see what matters today and drop busy work."],
   ["Fewer missed bills", "Bills and paydays appear on the same Agenda as your Tasks, so due dates are hard to miss."],
-  ["No sync fees for your own cloud", `Sync across ${site.computers} computers through your own Google Drive, iCloud Drive or OneDrive at no extra cost.`],
+  ["No sync fees for your own cloud", `Sync across ${site.computers} computers through your own Google Drive, iCloud Drive, OneDrive or Dropbox at no extra cost.`],
   ["Learn it in an afternoon", "An illustrated User Handbook walks through every tab, step by step."],
 ];
 
@@ -96,7 +96,7 @@ const rows: [string, Cell, Cell, Cell, Cell, Cell][] = [
   ["Household Budget with bills and savings", "y", "n", "n", "Build it yourself", "y"],
   ["Bills appear as reminders in your Agenda", "y", "n", "n", "n", "n"],
   ["Journal linked to Goals and Tasks", "y", "n", "n", "Build it yourself", "n"],
-  ["Sync through your own Google Drive, iCloud Drive or OneDrive", "y", "n", "n", "n", "n"],
+  ["Sync through your own Google Drive, iCloud Drive, OneDrive or Dropbox", "y", "n", "n", "n", "n"],
   ["No account, data stays on your computer", "y", "n", "n", "n", "n"],
 ];
 function C({ v, us }: { v: Cell; us?: boolean }) {
@@ -135,7 +135,7 @@ export function Compare() {
 }
 
 const faqs = [
-  ["Where is my data stored?", "On your own computer, or in your own Google Drive, iCloud Drive or OneDrive account with BYO Cloud. Goalificus never needs its own account."],
+  ["Where is my data stored?", "On your own computer, or in your own Google Drive, iCloud Drive, OneDrive or Dropbox account with BYO Cloud. Goalificus never needs its own account."],
   ["What happens when the trial ends?", "Goalificus switches to read-only. Every entry is kept, and you can still view and back it up. Buy a license to keep adding and editing."],
   ["Can I bring my plans from another app?", "Yes. Import a Vision roadmap, or start from the built-in sample and edit it."],
   ["Is it a subscription?", `No. You pay ${site.price} once for Local Storage or BYO Cloud and keep Goalificus Version 1.0 and its updates.`],

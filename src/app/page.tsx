@@ -216,9 +216,9 @@ export default function Home() {
             <p>The system is also built to change. Life rarely goes to plan, and when something shifts, you do not start over. You adjust the level where the change belongs and keep everything else intact. A missed week becomes a rescheduled Task, a method that is not working becomes a revised Plan, and a new priority becomes a new Goal within your Vision.</p>
           </div>
           <div className="prose practice">
-            <h3 className="h3big">Each level answers &ldquo;why&rdquo; for the one below it</h3>
-            <p>Your Vision sits at the center. Each Goal serves the Vision, each Plan serves a Goal, Phases run a Plan in stages, Projects hold the work, and Tasks put it on your calendar. Because every item is linked to its parent, a Task is never just a chore. It is the smallest step toward the life you described.</p>
-            <p>Around the plan sit Mind, Body and Life, with the habits, routines, connection and energy that keep you going.</p>
+            <h3 className="h3big">Why Go for a Run on Tuesday?</h3>
+            <p>Picture someone who wants to stay active for years to come. Their Goal is to run a 5K, and a Couch to 5K Plan will get them there, starting with a walk-run Phase. One Task in it reads: walk and jog for 20 minutes on Tuesday. On a tired morning, a line like that is easy to skip. It is much harder to skip when you can see the race, and the life you want, standing behind it.</p>
+            <p>Real life rarely fits in one box. A run with a friend strengthens your Body, clears your Mind and makes time for someone in your Life, so a single item in Goalificus can belong to more than one of the three.</p>
           </div>
         </div>
       </section>

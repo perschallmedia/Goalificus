@@ -11,7 +11,7 @@ const icons: Record<OS, React.ReactNode> = {
 const info: Record<OS, { name: string; req: [string, string]; label: string; alt: string }> = {
   mac: { name: "macOS", req: ["macOS 12 or later", "Apple Silicon and Intel"], label: "Download for Mac (.dmg)", alt: "Version 1.0 Installer" },
   windows: { name: "Windows", req: ["Windows 10 or 11", "64-bit"], label: "Download for Windows (.exe)", alt: "Version 1.0 Installer" },
-  linux: { name: "Linux", req: ["Ubuntu 20.04, Fedora 36 or later", "64-bit"], label: "Download for Linux (.AppImage)", alt: "Also available as .deb and .rpm" },
+  linux: { name: "Linux", req: ["Ubuntu 20.04, Fedora 36 or later", "64-bit"], label: "Download for Linux (.AppImage)", alt: "Also available as .deb" },
 };
 
 function detect(): OS | null {

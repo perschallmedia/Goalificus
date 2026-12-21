@@ -10,9 +10,9 @@ const apps = [
 ];
 
 const dims = [
-  { c: "var(--b)", cue: "In complete silence", big: "Your MIND.", p: "All that remains are your thoughts and feelings. Your personality, your memories, your ambitions and your dreams. Everything that makes you who you are.", chips: ["Thoughts", "Memories", "Dreams"] },
-  { c: "var(--o)", cue: "Open your eyes", big: "Your BODY.", p: "Your hands, your arms, your legs. A slight headache, some tension in your shoulders. You become aware of your health, your energy and your strength.", chips: ["Health", "Energy", "Strength"] },
-  { c: "var(--g)", cue: "Now look around", big: "Your LIFE.", p: "Bills waiting to be paid. Work clothes on a chair. A calendar full of commitments. A home, a career, relationships and dreams that reach far beyond this moment.", chips: ["Home", "Career", "Family", "Money"] },
+  { c: "var(--b)", cue: "In complete silence", big: "Your MIND", p: "All that remains are your thoughts and feelings. Your personality, your memories, your ambitions and your dreams. Everything that makes you who you are.", chips: ["Thoughts", "Memories", "Dreams"] },
+  { c: "var(--o)", cue: "Open your eyes", big: "Your BODY", p: "Your hands, your arms, your legs. A slight headache, some tension in your shoulders. You become aware of your health, your energy and your strength.", chips: ["Health", "Energy", "Strength"] },
+  { c: "var(--g)", cue: "Now look around", big: "Your LIFE", p: "Bills waiting to be paid. Work clothes on a chair. A calendar full of commitments. A home, a career, relationships and dreams that reach far beyond this moment.", chips: ["Home", "Career", "Family", "Money"] },
 ];
 
 const tools = [

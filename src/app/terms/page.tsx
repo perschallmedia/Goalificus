@@ -40,7 +40,7 @@ export default function Page() {
       <p>Everything you enter in Goalificus belongs to you. It is stored on your own computer, or in your own cloud storage account if you turn on BYO Cloud. We do not receive or store your Visions, Tasks, Budget figures, Journal entries or pictures. See our <Link href="/privacy">Privacy Policy</Link> for the small amount of license information the app sends us. You are responsible for keeping backups; the app includes a backup feature to help.</p>
 
       <h2>Third-party services</h2>
-      <p>BYO Cloud uses storage services you choose, such as Google Drive, iCloud Drive or OneDrive. Those services are run by other companies under their own terms, and we are not responsible for their availability or for data stored with them.</p>
+      <p>BYO Cloud uses storage services you choose, such as Google Drive, iCloud Drive, OneDrive or Dropbox. Those services are run by other companies under their own terms, and we are not responsible for their availability or for data stored with them.</p>
 
       <h2>Refunds</h2>
       <p>Every purchase has a {site.refundDays}-day money-back guarantee. See our <Link href="/refund-policy">Refund Policy</Link>.</p>

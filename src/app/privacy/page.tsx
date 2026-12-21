@@ -10,7 +10,7 @@ export default function Page() {
       <p>This policy covers the Goalificus website and the Goalificus app with Local Storage and BYO Cloud. If we later offer an optional Managed Cloud service, it will have its own privacy and service terms describing how it hosts, syncs, secures and retains data, and you will see them before you choose it.</p>
 
       <h2>What stays on your computer</h2>
-      <p>Your Visions, Eras, Goals, Plans, Projects, Tasks, Agenda, Budget figures, Journal entries and pictures are stored only on your computer, or in your own Google Drive, iCloud Drive or OneDrive account if you turn on BYO Cloud. We cannot see or access them.</p>
+      <p>Your Visions, Eras, Goals, Plans, Projects, Tasks, Agenda, Budget figures, Journal entries and pictures are stored only on your computer, or in your own Google Drive, iCloud Drive, OneDrive or Dropbox account if you turn on BYO Cloud. We cannot see or access them.</p>
 
       <h2>What the app sends us</h2>
       <p>To run the free trial and the {site.computers}-computer license limit, the app sends a small amount of information to our license server:</p>

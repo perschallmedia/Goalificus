@@ -58,7 +58,7 @@ const fourTools = [
 
 const storage = [
   { icon: "local", t: "Local", s: "SQLite on device", p: "Everything stays on your computer. Works fully offline.", badge: "Included" },
-  { icon: "cloud", t: "BYO Cloud", s: "Encrypted sync", p: "Sync through your own Google Drive, iCloud Drive or OneDrive, encrypted on your computer first.", badge: "Included" },
+  { icon: "cloud", t: "BYO Cloud", s: "Encrypted sync", p: "Sync through your own Google Drive, iCloud Drive, OneDrive or Dropbox, encrypted on your computer first.", badge: "Included" },
   { icon: "managed", t: "Managed", s: "Hosted service", p: "We host and sync for you, billed monthly. Optional.", badge: "Coming later" },
 ];
 

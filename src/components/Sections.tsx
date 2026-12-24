@@ -137,7 +137,7 @@ export function Compare() {
 const faqs = [
   ["Where is my data stored?", "On your own computer, or in your own Google Drive, iCloud Drive, OneDrive or Dropbox account with BYO Cloud. Goalificus never needs its own account."],
   ["What happens when the trial ends?", "Goalificus switches to read-only. Every entry is kept, and you can still view and back it up. Buy a license to keep adding and editing."],
-  ["Can I bring my plans from another app?", "Not from other apps yet. Version 1.0 cannot import calendar events from Google Calendar, Apple Calendar or similar apps. We plan to add calendar import in the next update. For now, you can start from the built-in sample Vision roadmap and edit it."],
+  ["Can I bring my plans from another app?", "Not from other apps yet. Version 1.0 cannot import calendar events from Google Calendar, Apple Calendar or similar apps. We plan to add calendar import in a future update. For now, you can start from the built-in sample Vision roadmap and edit it."],
   ["Is it a subscription?", `No. You pay ${site.price} once for Local Storage or BYO Cloud and keep Goalificus Version 1.0 and its updates.`],
   ["How many computers can I use?", `One license covers up to ${site.computers} of your own computers, in any mix of Mac, Windows and Linux. You can move a license to a new computer at any time.`],
   ["What if it is not right for me?", `Every purchase has a ${site.refundDays}-day money-back guarantee. See the Refund Policy for details.`],

@@ -5,7 +5,7 @@ export const metadata: Metadata = {};
 
 export default function Page() {
   return (
-    <Doc eyebrow="Legal" title="Refund Policy">
+    <Doc date="December 13, 2026" eyebrow="Legal" title="Refund Policy">
       <div className="card">
         <p style={{ margin: 0 }}><b>{site.refundDays}-day money-back guarantee.</b> If Goalificus is not right for you, ask for a full refund within {site.refundDays} days of your purchase. No questions asked.</p>
       </div>

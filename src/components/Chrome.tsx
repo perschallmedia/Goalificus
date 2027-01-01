@@ -41,7 +41,7 @@ export function SiteFooter() {
             <Link href="/refund-policy">Refund Policy</Link>
             <Link href="/contact">Contact</Link>
           </nav>
-          <span>© 2026 {site.company}</span>
+          <span>© 2026–2027 {site.company}</span>
         </div>
         <p className="legal">
           Goalificus is a product of {site.company}. Orders are processed by Paddle.com, our reseller and merchant of record.

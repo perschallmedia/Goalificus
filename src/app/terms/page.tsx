@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Doc, Mail } from "@/components/Doc";
+import { Doc, Mail, MailingAddress } from "@/components/Doc";
 import { site } from "@/lib/site";
 export const metadata: Metadata = {};
 
@@ -53,6 +53,7 @@ export default function Page() {
 
       <h2>Limitation of liability</h2>
       <p>To the fullest extent the law allows, {site.company} is not liable for indirect, incidental or consequential damages, or for lost data or profits, arising from your use of Goalificus. Our total liability for any claim is limited to the amount you paid for your license.</p>
+      <p>Nothing in these terms excludes or limits liability that cannot be excluded or limited under applicable law, such as liability for fraud, or for death or personal injury caused by negligence.</p>
 
       <h2>Ending this agreement</h2>
       <p>You may stop using Goalificus at any time. If you break these terms, your license may end. Your data stays on your computer either way.</p>
@@ -65,6 +66,7 @@ export default function Page() {
 
       <h2>Contact</h2>
       <p>Goalificus is an assumed name of {site.company}, an {site.companyState} limited liability company. Email <Mail />.</p>
+      <MailingAddress />
     </Doc>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Doc, Mail } from "@/components/Doc";
+import { Doc, Mail, MailingAddress } from "@/components/Doc";
 import { site } from "@/lib/site";
 export const metadata: Metadata = {};
 
@@ -15,9 +15,11 @@ export default function Page() {
       <h2>What the app sends us</h2>
       <p>To run the free trial and the {site.computers}-computer license limit, the app sends a small amount of information to our license server:</p>
       <ul>
-        <li><b>During the trial:</b> a pseudonymous computer ID (a one-way code that identifies the computer without revealing anything else about it), a computer name you can change, the platform (Mac, Windows or Linux) and the app version. It does not name you or include your email address.</li>
+        <li><b>During the trial:</b> a pseudonymous computer ID (a one-way code that identifies the computer without revealing anything else about it), your computer&apos;s name as set in its operating system (which may include your own name; you can change it in your computer&apos;s settings), the platform (Mac, Windows or Linux) and the app version. It does not name you or include your email address.</li>
         <li><b>After you buy:</b> the same information plus your license key, so the computer ID becomes associated with your license and we can confirm the license and show your computers in your account.</li>
       </ul>
+      <p>We store the computer name when you activate a license, not for the free trial.</p>
+      <p>The app also checks GitHub for newer versions. As with any internet request, GitHub receives your IP address. The app sends none of your Goalificus records with this check.</p>
 
       <h2>What we collect when you buy</h2>
       <p>Paddle.com, our reseller and merchant of record, handles checkout. Paddle collects your payment details, name, email address and country, and processes them under its own <a href="https://www.paddle.com/legal/privacy" rel="noopener">privacy policy</a>. Paddle shares your email address, country and order details with us so we can send your license key, provide support and process refunds. We never receive your full card details.</p>
@@ -34,13 +36,19 @@ export default function Page() {
       <p>We do not sell or rent personal information, and we do not send marketing email unless you ask for it.</p>
 
       <h2>Service providers</h2>
-      <p>We use Paddle for checkout, Supabase for the license server and account sign-in, an email provider to send license keys and sign-in links, and a hosting provider for this website. Each handles information only to provide its service to us.</p>
+      <p>We use Paddle for checkout, Supabase for the license server and account sign-in, Resend to send license keys and sign-in links, Google Workspace for our email, including support messages, Vercel to host this website, Cloudflare for our domain settings and GitHub for app update checks.</p>
 
       <h2>How long we keep it</h2>
-      <p>Trial records are kept so a trial cannot be restarted on the same computer. License and purchase records are kept for as long as your license exists and as required for tax and accounting. You can ask us to delete your account information at any time, subject to those legal requirements.</p>
+      <p>Trial records (computer ID, platform, app version and dates) are kept so a trial cannot be restarted on the same computer. License, computer and activation records, including computers you have removed, are kept for as long as your license exists, to enforce the computer limit and handle disputes. Purchase records are kept as long as tax and accounting law requires. Account sign-in links expire after 20 minutes and sign-in sessions after 12 hours. Support emails are kept as long as needed to help you and keep a record of the request. You can ask us to delete your information at any time, subject to these needs and legal requirements.</p>
+
+      <h2>Why we are allowed to use it</h2>
+      <p>If the GDPR or a similar law applies to you, we rely on: our contract with you (licenses, license keys, your account and support); our legitimate interests (preventing repeated trials and license misuse, and keeping our services secure); and legal obligations (tax and accounting records).</p>
+
+      <h2>Where information is processed</h2>
+      <p>{site.company} is based in the United States. We and our service providers may process information in the United States and other countries, whose privacy laws may differ from those where you live.</p>
 
       <h2>Your choices and rights</h2>
-      <p>You can ask to see, correct or delete the personal information we hold about you, or object to how we use it, by emailing <Mail />. Depending on where you live, you may have additional rights under laws such as the GDPR or state privacy laws, and we will honor them.</p>
+      <p>You can ask to see, correct or delete the personal information we hold about you, or object to how we use it, by emailing <Mail />. Depending on where you live, you may have additional rights under laws such as the GDPR or state privacy laws, and we will honor them. You may also complain to the privacy or data protection authority where you live.</p>
 
       <h2>Children</h2>
       <p>Goalificus is not directed to children under 13, and we do not knowingly collect their personal information.</p>
@@ -50,6 +58,7 @@ export default function Page() {
 
       <h2>Contact</h2>
       <p>{site.company}, maker of Goalificus. Email <Mail />.</p>
+      <MailingAddress />
     </Doc>
   );
 }

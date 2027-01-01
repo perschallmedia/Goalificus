@@ -19,7 +19,7 @@ export const site = {
     windows: null as string | null,
     linux: null as string | null,
   },
-  lastUpdated: "December 13, 2026",
+  lastUpdated: "January 1, 2027",
 };
 
 // Paddle checkout settings come from Vercel environment variables.

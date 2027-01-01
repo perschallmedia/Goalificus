@@ -9,9 +9,9 @@ const icons: Record<OS, React.ReactNode> = {
   linux: <svg viewBox="0 0 24 24" fill="none" stroke="#f39a3b" strokeWidth="1.6" aria-hidden="true"><path d="M12 2.5c-2.2 0-3.3 2-3.3 4.3 0 1.6.4 2.6-.6 4.1-1.3 1.9-3.4 4.3-3.4 6.7 0 .9.4 1.7 1.1 2 1 .5 2.1-.3 3-.3h6.4c.9 0 2 .8 3 .3.7-.3 1.1-1.1 1.1-2 0-2.4-2.1-4.8-3.4-6.7-1-1.5-.6-2.5-.6-4.1 0-2.3-1.1-4.3-3.3-4.3z" /><circle cx="10.5" cy="7" r=".6" fill="#f39a3b" /><circle cx="13.5" cy="7" r=".6" fill="#f39a3b" /><path d="M10.6 9.2c.8.6 2 .6 2.8 0" /></svg>,
 };
 const info: Record<OS, { name: string; req: [string, string]; label: string; alt: string }> = {
-  mac: { name: "macOS", req: ["macOS 12 or later", "Apple Silicon and Intel"], label: "Download for Mac (.dmg)", alt: "Version 1.0 Installer" },
+  mac: { name: "macOS", req: ["macOS 13 or later", "Apple Silicon and Intel"], label: "Download for Mac (.dmg)", alt: "Version 1.0 Installer" },
   windows: { name: "Windows", req: ["Windows 10 or 11", "64-bit"], label: "Download for Windows (.exe)", alt: "Version 1.0 Installer" },
-  linux: { name: "Linux", req: ["Ubuntu 20.04, Fedora 36 or later", "64-bit"], label: "Download for Linux (.AppImage)", alt: "Also available as .deb" },
+  linux: { name: "Linux", req: ["Ubuntu 24.04 or later, or a supported Fedora", "64-bit"], label: "Download for Linux (.AppImage)", alt: "Also available as .deb" },
 };
 
 function detect(): OS | null {

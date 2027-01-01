@@ -21,6 +21,7 @@ export function Pricing({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" })
             <ul>
               <li>The complete app on Mac, Windows or Linux</li>
               <li>Sample Vision to explore</li>
+              <li>The complete User Handbook (PDF)</li>
               <li>Read-only after {site.trialDays} days, nothing deleted</li>
             </ul>
             <Link className="btn" href="/download">Start Free Trial</Link>
